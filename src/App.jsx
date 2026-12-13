@@ -4,11 +4,10 @@ import Hero from './components/Hero';
 import PromotionsSection from './components/PromotionsSection';
 import CrmModules from './components/CrmModules';
 import PriceCalculator from './components/PriceCalculator';
+import Ecosystem from './components/Ecosystem';
+import EcosystemDialog from './components/EcosystemDialog';
 import PricingPlans from './components/PricingPlans';
 import FeatureUniverse from './components/FeatureUniverse';
-import Architecture from './components/Architecture';
-import Telephony from './components/Telephony';
-import CtaBand from './components/CtaBand';
 import VoiceSamples from './components/VoiceSamples';
 import FAQSection from './components/FAQSection';
 import Footer from './components/Footer';
@@ -27,6 +26,10 @@ export default function App() {
     }
   });
   const [isPurchaseModalOpen, setIsPurchaseModalOpen] = useState(false);
+  const [currency, setCurrency] = useState('INR');
+  const [dialog, setDialog] = useState(null);
+  const [bundleChoice, setBundleChoice] = useState({ seats: null, revision: 0 });
+  const requestDemo = context => setDialog({ context });
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -64,15 +67,13 @@ export default function App() {
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 
       <main>
-        <Hero />
+        <Hero onRequest={() => requestDemo('')} />
         <PromotionsSection />
         <CrmModules />
-        <PriceCalculator />
-        <PricingPlans onOpenPurchaseModal={() => setIsPurchaseModalOpen(true)} />
+        <PriceCalculator key={bundleChoice.revision} bundleSeats={bundleChoice.seats} {...{ currency, setCurrency }} />
+        <Ecosystem {...{ currency, setCurrency }} onVideo={video => setDialog({ video })} onRequest={requestDemo} onPurchase={() => setIsPurchaseModalOpen(true)} />
+        <PricingPlans currency={currency} onLoadBundle={seats => setBundleChoice(prev => ({ seats, revision: prev.revision + 1 }))} onOpenPurchaseModal={() => setIsPurchaseModalOpen(true)} />
         <FeatureUniverse />
-        <Architecture />
-        <Telephony />
-        <CtaBand />
         <VoiceSamples />
         <FAQSection />
       </main>
@@ -81,9 +82,12 @@ export default function App() {
 
       {/* Enterprise Purchase Model Modal */}
       <PurchaseModal 
+        currency={currency}
+        onRequest={context => { setIsPurchaseModalOpen(false); requestDemo(context); }}
         isOpen={isPurchaseModalOpen} 
         onClose={() => setIsPurchaseModalOpen(false)} 
       />
+      {dialog && <EcosystemDialog {...dialog} onClose={() => setDialog(null)} />}
 
       {/* Back to Top */}
       <FloatingActions />

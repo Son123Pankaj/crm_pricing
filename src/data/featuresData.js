@@ -1,4 +1,9 @@
 export const featuresData = [
+  ["Hiring & workforce","Hire AI candidate outreach","Send WhatsApp interview invitations, reminders and shortlist updates after voice and text screening."],
+  ["Hiring & workforce","Avyukta HRIS onboarding","Manage employee documents, offer letters and payroll slips."],
+  ["Hiring & workforce","Avyukta LMS training and certification","Build role-based learning paths, assess skills and issue completion certificates."],
+  ["Hiring & workforce","AI Camera attendance","Connect CCTV attendance and occupancy to shift logs and payroll."],
+  ["Sales CRM","Avyukta Blitz lead enrichment","Find and enrich B2B and B2C leads and coordinate voice, WhatsApp, SMS and email outreach."],
   ["Sales CRM","Automatic follow-up reminders & snooze","Follow-up automation and controlled next-touch scheduling."],
   ["Sales CRM","Omni-channel follow-up & marketing","Coordinate outreach across supported communication channels."],
   ["Sales CRM","Lead costing & target reports","Track lead economics and target-wise performance."],
@@ -124,6 +129,7 @@ export const featuresData = [
 
 export const featureCategories = [
   "all",
+  "Hiring & workforce",
   "Sales CRM",
   "Task CRM",
   "HRMS CRM",

@@ -29,7 +29,7 @@ const FAQS = [
     question: 'Can Avyukta CRM be hosted on-premise?',
     answer: 'The published deployment choices are hosted/cloud, self-hosted and on-premise. Purchase and EMI commercial models are also available for eligible deployments; confirm requirements and terms with the sales team.',
     links: [
-      { label: 'See deployment options', href: '#architecture' },
+      { label: 'See deployment options', href: 'https://www.avyukta.in/architecture.php' },
       { label: 'Contact the sales team', href: '#contact' },
     ],
   },
@@ -37,7 +37,7 @@ const FAQS = [
     question: 'Which calling and telephony options are available?',
     answer: 'The listed calling models include connecting an existing SIP trunk, procuring DID numbers and using optimized routing for domestic or worldwide voice operations. Available tariffs depend on the selected calling plan.',
     links: [
-      { label: 'Explore voice and telephony', href: '#telephony' },
+      { label: 'Estimate trunk channel pricing', href: '#module-estimate' },
     ],
   },
   {

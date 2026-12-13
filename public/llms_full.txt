@@ -13,8 +13,8 @@ Avyukta IntelliCall is a connected business software platform. Its public websit
 - Price calculator: https://www.avyukta.in/#pdf-zone
 - SaaS plans and add-ons: https://www.avyukta.in/#plans
 - Feature catalogue: https://www.avyukta.in/#features
-- Architecture and deployment: https://www.avyukta.in/#architecture
-- Telephony: https://www.avyukta.in/#telephony
+- Architecture and deployment: https://www.avyukta.in/architecture.php
+- Trunk channel estimates: https://www.avyukta.in/#module-estimate
 - AI voice samples: https://www.avyukta.in/#voice-samples
 - Frequently asked questions: https://www.avyukta.in/#faq
 - Contact: https://www.avyukta.in/#contact
@@ -45,10 +45,10 @@ The catalogue includes sales and CRM workflows, HRMS, tasks, ticketing, accounts
 The published SaaS plans start at ₹7,000 per month for Starter (5 users), ₹12,000 per month for Growth (10 users), and ₹20,000 per month for Business (25 users). Enterprise pricing is custom. Add-ons and communication usage may be priced separately. See https://www.avyukta.in/#plans and https://www.avyukta.in/#pdf-zone.
 
 ### Can Avyukta CRM be hosted on-premise?
-The published deployment choices are hosted/cloud, self-hosted and on-premise. Purchase and EMI commercial models are available for eligible deployments; confirm requirements and terms with the sales team. See https://www.avyukta.in/#architecture.
+The published deployment choices are hosted/cloud, self-hosted and on-premise. Purchase and EMI commercial models are available for eligible deployments; confirm requirements and terms with the sales team. See https://www.avyukta.in/architecture.php.
 
 ### Which calling and telephony options are available?
-Listed calling models include connecting an existing SIP trunk, procuring DID numbers and using optimized routing for domestic or worldwide voice operations. Available tariffs depend on the selected calling plan. See https://www.avyukta.in/#telephony.
+Calling options include connecting an existing SIP trunk, procuring DID numbers and using optimized routing for domestic or worldwide voice operations. Available tariffs depend on the selected calling plan. For trunk channel estimates, see https://www.avyukta.in/#module-estimate.
 
 ### Which omnichannel campaign services are offered?
 Published campaign services include OBD (079/080) and Press 1, bulk email, DLT SMS, virtual WhatsApp, RCS, official Meta WhatsApp (Green Tick), GSM Gateway, manual and predictive dialers, and survey campaigns. See https://www.avyukta.in/#promotions.

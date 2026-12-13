@@ -10,8 +10,8 @@
 - CRM modules: https://www.avyukta.in/#crm
 - Pricing and calculator: https://www.avyukta.in/#plans
 - Feature catalogue: https://www.avyukta.in/#features
-- Deployment options: https://www.avyukta.in/#architecture
-- Telephony: https://www.avyukta.in/#telephony
+- Deployment options: https://www.avyukta.in/architecture.php
+- Trunk channel estimates: https://www.avyukta.in/#module-estimate
 - FAQs: https://www.avyukta.in/#faq
 - Contact: https://www.avyukta.in/#contact
 

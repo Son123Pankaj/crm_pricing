@@ -5,7 +5,7 @@ import ImageLightbox from './ImageLightbox';
 
 const HERO_IMAGES = SHOWCASE_GALLERIES.hero;
 
-export default function Hero() {
+export default function Hero({ onRequest }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [heroImageSrc, setHeroImageSrc] = useState(HERO_IMAGES[0].src);
   const heroTriggerRef = useRef(null);
@@ -60,6 +60,7 @@ export default function Hero() {
 
             <div className="cta">
               <a className="btn primary" href="#plans" onClick={scrollToPlans}>Explore SaaS Plans →</a>
+              <button className="btn" onClick={onRequest}>Sandbox / free demo</button>
               <a className="btn wa" href={buildWaHref(CONTACTS.aiBot.whatsapp, 'Hi Avyukta AI Bot, please guide me on your plans.')} target="_blank" rel="noopener noreferrer">
                 AI Chat
               </a>

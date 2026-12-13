@@ -1,6 +1,8 @@
 import React from 'react';
+import { crmBundles } from '../data/pricingData';
+import { formatMoney } from '../data/ecosystem';
 
-export default function PricingPlans({ onOpenPurchaseModal }) {
+export default function PricingPlans({ onOpenPurchaseModal, onLoadBundle, currency }) {
   return (
     <section className="section" id="plans" data-html2canvas-ignore>
       <div className="container">
@@ -15,7 +17,7 @@ export default function PricingPlans({ onOpenPurchaseModal }) {
           <article className="price">
             <span className="tag">STARTER</span>
             <h3>CRM Starter</h3>
-            <div className="money">₹7,000 <small>/ month</small></div>
+            <div className="money">{formatMoney(crmBundles[5].price, currency)} <small>/ month</small></div>
             <ul>
               <li>5 users</li>
               <li>Lead & contact management</li>
@@ -24,12 +26,13 @@ export default function PricingPlans({ onOpenPurchaseModal }) {
               <li>Proposals, proforma & invoice</li>
               <li>Tickets & dashboards</li>
             </ul>
+            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(5)}>Load Starter estimate</a>
           </article>
 
           <article className="price pop">
             <span className="tag">MOST POPULAR</span>
             <h3>CRM Growth</h3>
-            <div className="money">₹12,000 <small>/ month</small></div>
+            <div className="money">{formatMoney(crmBundles[10].price, currency)} <small>/ month</small></div>
             <ul>
               <li>10 users</li>
               <li>Everything in Starter</li>
@@ -39,12 +42,13 @@ export default function PricingPlans({ onOpenPurchaseModal }) {
               <li>Omni-channel history</li>
               <li>API access</li>
             </ul>
+            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(10)}>Load Growth estimate</a>
           </article>
 
           <article className="price">
             <span className="tag">BUSINESS</span>
             <h3>CRM Business</h3>
-            <div className="money">₹20,000 <small>/ month</small></div>
+            <div className="money">{formatMoney(crmBundles[25].price, currency)} <small>/ month</small></div>
             <ul>
               <li>25 users</li>
               <li>Everything in Growth</li>
@@ -53,6 +57,7 @@ export default function PricingPlans({ onOpenPurchaseModal }) {
               <li>Advanced dashboards</li>
               <li>Priority support</li>
             </ul>
+            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(25)}>Load Business estimate</a>
           </article>
 
           <article className="price">

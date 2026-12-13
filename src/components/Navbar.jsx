@@ -6,13 +6,12 @@ const SECTIONS = [
   { id: 'promotions', label: 'Promotions' },
   { id: 'crm', label: 'CRM' },
   { id: 'pdf-zone', label: 'Calculator' },
+  { id: 'platforms', label: 'Platforms' },
   { id: 'plans', label: 'Pricing' },
   { id: 'features', label: 'Features' },
-  { id: 'architecture', label: 'Architecture' },
-  { id: 'telephony', label: 'Telephony' },
-  { id: 'contact', label: 'Contact' },
   { id: 'voice-samples', label: 'AI Voice' },
-  { id: 'faq', label: 'FAQs' }
+  { id: 'faq', label: 'FAQs' },
+  { id: 'contact', label: 'Contact' }
 ];
 
 const MOBILE_DRAWER_BREAKPOINT = 1100;

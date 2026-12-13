@@ -1,11 +1,10 @@
 import React, { useState, useId } from 'react';
-import { fxRates, billingOptions, addOnsList, calculateQuoteTotals } from '../data/pricingData';
+import { fxRates, billingOptions, addOnsList, calculateQuoteTotals, crmBundles } from '../data/pricingData';
 import { CONTACTS, buildWaHref } from '../data/contacts';
 
-export default function PriceCalculator() {
-  const [seatsInput, setSeatsInput] = useState('5');
+export default function PriceCalculator({ bundleSeats, currency, setCurrency }) {
+  const [seatsInput, setSeatsInput] = useState(String(bundleSeats || 5));
   const [billingCycle, setBillingCycle] = useState('1'); // '1', '.95', '.90', '.85'
-  const [currency, setCurrency] = useState('INR');
   const [selectedAddons, setSelectedAddons] = useState({});
   const [leadEmail, setLeadEmail] = useState('');
   const [quoteFeedback, setQuoteFeedback] = useState({ type: '', text: '', summary: '' });
@@ -17,7 +16,8 @@ export default function PriceCalculator() {
   const currencyId = useId();
   const emailId = useId();
 
-  const quote = calculateQuoteTotals({ seats: seatsInput, billingFactor: billingCycle, currency, selectedAddons });
+  const bundle = Number(seatsInput) === bundleSeats ? crmBundles[bundleSeats] : null;
+  const quote = calculateQuoteTotals({ seats: seatsInput, billingFactor: billingCycle, currency, selectedAddons, bundleSeats: bundle && bundleSeats });
   const seats = quote.seats;
   const curr = fxRates[currency] || fxRates.INR;
   const formatAmount = (val) => val.toLocaleString(currency === 'INR' ? 'en-IN' : 'en-US');
@@ -61,7 +61,7 @@ export default function PriceCalculator() {
   const buildQuoteSummary = (recipientEmail) => {
     const addonsText = quote.addonNames.length ? quote.addonNames.join(', ') : 'None';
     return [
-      'Avyukta IntelliCall CRM Quote Estimate',
+      bundle ? bundle.name + ' bundle estimate' : 'Avyukta IntelliCall CRM Quote Estimate',
       `Email: ${recipientEmail}`,
       `Seats: ${seats}`,
       `Billing: ${billingLabel}`,
@@ -69,7 +69,7 @@ export default function PriceCalculator() {
       `CRM Platform: ${curr.sym}${formatAmount(baseConv)}`,
       `Add-ons (${addonsText}): ${curr.sym}${formatAmount(addonsConv)}${hasUsageAddon ? ' + usage' : ''}`,
       `Discount: ${discountConv > 0 ? `- ${curr.sym}${formatAmount(discountConv)}` : `${curr.sym}0`}`,
-      `Estimated Total: ${curr.sym}${formatAmount(totalConv)} (excl. taxes)`
+      `Estimated monthly total: ${curr.sym}${formatAmount(totalConv)} (excl. taxes)`
     ].join('\n');
   };
 
@@ -133,12 +133,14 @@ export default function PriceCalculator() {
         <p className="lead" data-html2canvas-ignore>
           Create your own custom fields, stages and dispositions. And when your workflow needs more than configuration, Avyukta can be modified specifically for your business.
         </p>
+        <a className="eco-link" href="#module-estimate">Price individual AI, HR, CRM and telecom modules →</a>
 
         {/* Interactive Calculator Engine */}
         <div className="calculator" id="calculator">
           <div className="calcbox">
             <div className="kicker">PRICE CALCULATOR</div>
             <h2 style={{ fontSize: '34px', margin: '8px 0' }}>Build your Avyukta stack.</h2>
+            {bundle && <strong>{bundle.name} · {bundleSeats} included seats</strong>}
             <p className="lead">
               Enter seats, choose add-ons and select the billing cycle. The payable software total updates instantly.
             </p>
@@ -231,7 +233,7 @@ export default function PriceCalculator() {
           {/* Real-time Calculation Summary Box */}
           <div className="totalbox">
             <div className="live"><i /> LIVE PRICE</div>
-            <h3>Estimated final price</h3>
+            <h3>Estimated monthly price</h3>
             <div className="totalprice" id="finalPrice">
               {curr.sym}{formatAmount(totalConv)}
             </div>
@@ -288,7 +290,7 @@ export default function PriceCalculator() {
                   {isDownloadingPdf ? 'Generating PDF…' : '⬇ Download PDF'}
                 </button>
               </div>
-              {quoteFeedback.text && (
+              {quoteFeedback.text && (!quoteFeedback.summary || quoteFeedback.summary === buildQuoteSummary(leadEmail.trim())) && (
                 <div
                   className={`calc-feedback ${quoteFeedback.type === 'error' ? 'is-error' : 'is-success'}`}
                   role={quoteFeedback.type === 'error' ? 'alert' : 'status'}

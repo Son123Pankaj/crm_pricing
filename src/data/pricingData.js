@@ -23,14 +23,21 @@ export function calculateCrmBasePrice(seats) {
   return tier.type === 'flat' ? tier.value : s * tier.value;
 }
 
-export function calculateQuoteTotals({ seats, billingFactor = 1, currency = 'INR', selectedAddons = {} } = {}) {
+export const crmBundles = {
+  5: { name: 'CRM Starter', price: 7000 },
+  10: { name: 'CRM Growth', price: 12000 },
+  25: { name: 'CRM Business', price: 20000 }
+};
+
+export function calculateQuoteTotals({ seats, billingFactor = 1, currency = 'INR', selectedAddons = {}, bundleSeats } = {}) {
   const normalizedSeats = Math.max(1, Math.min(1000, parseInt(seats, 10) || 1));
   const selectedCurrency = fxRates[currency] || fxRates.INR;
   const factor = Number.isFinite(Number(billingFactor))
     ? Math.max(0, Math.min(1, Number(billingFactor)))
     : 1;
   const selectedAddonsList = addOnsList.filter((item) => selectedAddons[item.id]);
-  const baseINR = calculateCrmBasePrice(normalizedSeats);
+  const bundle = bundleSeats === normalizedSeats && crmBundles[bundleSeats];
+  const baseINR = bundle ? bundle.price : calculateCrmBasePrice(normalizedSeats);
   const addonsINR = selectedAddonsList.reduce(
     (total, item) => total + item.priceINR * (item.perSeat ? normalizedSeats : 1),
     0
@@ -55,10 +62,10 @@ export function calculateQuoteTotals({ seats, billingFactor = 1, currency = 'INR
 }
 
 export const billingOptions = [
-  { value: '1', factor: 1, label: 'Monthly — no discount' },
-  { value: '.95', factor: 0.95, label: 'Quarterly — 5% off' },
-  { value: '.90', factor: 0.90, label: 'Half yearly — 10% off' },
-  { value: '.85', factor: 0.85, label: 'Annual — 15% off' }
+  { value: '1', months: 1, factor: 1, label: 'Monthly — no discount' },
+  { value: '.95', months: 3, factor: 0.95, label: 'Quarterly — 5% off' },
+  { value: '.90', months: 6, factor: 0.90, label: 'Half yearly — 10% off' },
+  { value: '.85', months: 12, factor: 0.85, label: 'Annual — 15% off' }
 ];
 
 export const addOnsList = [

@@ -1,7 +1,9 @@
 import React, { useEffect, useId, useRef } from 'react';
 import { purchaseModels } from '../data/pricingData';
+import { formatMoney } from '../data/ecosystem';
 
-export default function PurchaseModal({ isOpen, onClose }) {
+export default function PurchaseModal({ isOpen, onClose, currency, onRequest }) {
+  const cost = value => value.startsWith('₹') ? formatMoney(Number(value.slice(1).replaceAll(',', '')), currency) : value;
   const titleId = useId();
   const dialogRef = useRef(null);
   const onCloseRef = useRef(onClose);
@@ -80,6 +82,7 @@ export default function PurchaseModal({ isOpen, onClose }) {
                     <th>White Labelling</th>
                     <th>Customization (Mandays)</th>
                     <th>Support NoC</th>
+                    <th>Enquiry</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -87,12 +90,13 @@ export default function PurchaseModal({ isOpen, onClose }) {
                     <tr key={row.model}>
                       <td><strong>{row.model}</strong></td>
                       <td>{row.seats}</td>
-                      <td>{row.rate}</td>
-                      <td style={{ color: 'var(--cyan)', fontWeight: 600 }}>{row.cost}</td>
-                      <td>{row.poc}</td>
-                      <td>{row.whiteLabel}</td>
+                      <td>{cost(row.rate)}</td>
+                      <td style={{ color: 'var(--cyan)', fontWeight: 600 }}>{cost(row.cost)}</td>
+                      <td>{cost(row.poc)}</td>
+                      <td>{cost(row.whiteLabel)}</td>
                       <td>{row.mandays}</td>
                       <td>{row.noc}</td>
+                      <td><button className="eco-link" onClick={() => onRequest(row.model + ' · one-time purchase ' + cost(row.cost))}>Request {row.model}</button></td>
                     </tr>
                   ))}
                 </tbody>
