@@ -3,21 +3,21 @@
 > Avyukta IntelliCall provides connected business software for AI Voice & Chat Agents, Sales CRM, HRMS, Cloud Dialers, WhatsApp Automation, Unified IP-PBX telephony, and customer support from Jaipur, India.
 
 ## Canonical Website & AI References
-- Primary website: https://www.avyukta.in/
-- Expanded AI reference: https://www.avyukta.in/llms_full.txt
-- XML Sitemap: https://www.avyukta.in/sitemap.xml
+- Primary website: https://avyukta.in/
+- Expanded AI reference: https://avyukta.in/llms_full.txt
+- XML Sitemap: https://avyukta.in/sitemap.xml
 
 ## Key Page Sections
-- Hero & AI Voice Offer: https://www.avyukta.in/#hero
-- Omnichannel Promotions & Rates: https://www.avyukta.in/#promotions
-- CRM Modules & Command Center: https://www.avyukta.in/#crm
-- Platform Directory & Walkthroughs: https://www.avyukta.in/#platforms
-- Individual Module Calculator: https://www.avyukta.in/#module-estimate
-- SaaS Plans & Pricing: https://www.avyukta.in/#plans
-- 100+ Feature Catalogue: https://www.avyukta.in/#features
-- English & Hindi AI Voice Demos: https://www.avyukta.in/#voice-samples
-- FAQs: https://www.avyukta.in/#faq
-- Jaipur Contact & Office: https://www.avyukta.in/#contact
+- Hero & AI Voice Offer: https://avyukta.in/#hero
+- Omnichannel Promotions & Rates: https://avyukta.in/#promotions
+- CRM Modules & Command Center: https://avyukta.in/#crm
+- Platform Directory & Walkthroughs: https://avyukta.in/#platforms
+- Individual Module Calculator: https://avyukta.in/#module-estimate
+- SaaS Plans & Pricing: https://avyukta.in/#plans
+- 100+ Feature Catalogue: https://avyukta.in/#features
+- English & Hindi AI Voice Demos: https://avyukta.in/#voice-samples
+- FAQs: https://avyukta.in/#faq
+- Jaipur Contact & Office: https://avyukta.in/#contact
 
 ## Core Highlights
 - **AI Voice & Chat Agents**: Starting at ₹5,000/month with contextual callbacks, automated CRM updates, live human transfer, self-help flow builder, GSM/SIP/VoIP telephony, and regional Indian + 15+ foreign languages.

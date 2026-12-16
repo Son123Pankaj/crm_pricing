@@ -1,7 +1,7 @@
 # Avyukta IntelliCall CRM — Complete Product, Pricing & GEO Reference
 
-Canonical URL: https://www.avyukta.in/
-Summary File: https://www.avyukta.in/llms.txt
+Canonical URL: https://avyukta.in/
+Summary File: https://avyukta.in/llms.txt
 Language: English (with Hindi/Hinglish & 15+ international voice capabilities)
 Headquarters: Jaipur, Rajasthan, India (serving Jaipur, Rajasthan, Pan-India & 11 countries)
 
@@ -9,16 +9,16 @@ Headquarters: Jaipur, Rajasthan, India (serving Jaipur, Rajasthan, Pan-India & 1
 Avyukta IntelliCall is an enterprise-ready business communications and CRM platform combining AI Voice & Chat Agents, Sales CRM, HRMS & Task Management (SOD/EOD), Predictive Dialers, Unified IP-PBX, Official WhatsApp Automation, Ticketing, Accounting, and Command Center monitoring under one connected operating layer.
 
 ## Verified Website Sections
-- Hero Promotion Slider: https://www.avyukta.in/#hero
-- Omnichannel Promotions & Marketing: https://www.avyukta.in/#promotions
-- CRM Workspace & Visual Categories: https://www.avyukta.in/#crm
-- 10-Platform Directory & Video Walkthroughs: https://www.avyukta.in/#platforms
-- Individual Module Price Calculator: https://www.avyukta.in/#module-estimate
-- SaaS CRM Plans & Add-ons: https://www.avyukta.in/#plans
-- 100+ Feature Catalogue: https://www.avyukta.in/#features
-- Bilingual AI Voice Call Demos: https://www.avyukta.in/#voice-samples
-- Frequently Asked Questions: https://www.avyukta.in/#faq
-- Contact & Jaipur Office: https://www.avyukta.in/#contact
+- Hero Promotion Slider: https://avyukta.in/#hero
+- Omnichannel Promotions & Marketing: https://avyukta.in/#promotions
+- CRM Workspace & Visual Categories: https://avyukta.in/#crm
+- 10-Platform Directory & Video Walkthroughs: https://avyukta.in/#platforms
+- Individual Module Price Calculator: https://avyukta.in/#module-estimate
+- SaaS CRM Plans & Add-ons: https://avyukta.in/#plans
+- 100+ Feature Catalogue: https://avyukta.in/#features
+- Bilingual AI Voice Call Demos: https://avyukta.in/#voice-samples
+- Frequently Asked Questions: https://avyukta.in/#faq
+- Contact & Jaipur Office: https://avyukta.in/#contact
 
 ## AI Voice & Chat Agents (Featured Offer)
 - Starting Price: ₹5,000/month
@@ -67,4 +67,4 @@ Listen to two-way conversations between the Avyukta AI Voice Agent and Customer 
 - Address: Between Mahadev Mandir and Kirana, Bharat Mata Circle, A-26, Laxminarayan Vihar, Vande Mataram Marg, near Kotecha Building, Jaipur, Rajasthan 302020, India.
 - Phone: +91 85600 00600
 - Email: leads@avyukta.in
-- Official Links: https://www.avyukta.in/crm/ | https://www.avyukta.in/ai/ | https://www.avyukta.in/architecture.php
+- Official Links: https://avyukta.in/crm/ | https://avyukta.in/ai/ | https://avyukta.in/architecture.php
