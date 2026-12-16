@@ -245,7 +245,40 @@ button.eco-link { background: none; border: 0; cursor: pointer; padding: 0; }
 .module-summary summary { cursor: pointer; }
 .module-print .totalmeta { gap: 8px; }
 .module-print .totalmeta b { text-align: right; }
-.module-export { margin: 0 0 12px; }
+.module-export { margin: 0 0 10px; }
+.module-export .lead-capture-box {
+  margin-top: 14px;
+  gap: 8px;
+}
+.module-export .btn-group,
+.module-export .eco-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+.module-export .eco-actions {
+  margin: 8px 0 0;
+}
+.module-export .btn,
+.module-summary > .btn.primary {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.2;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+}
+@media (max-width: 400px) {
+  .module-export .btn-group,
+  .module-export .eco-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .ecosystem-dialog {
   width: min(760px, calc(100vw - 20px));
   max-width: calc(100vw - 20px);
