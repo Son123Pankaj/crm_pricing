@@ -1,74 +1,70 @@
-# Avyukta IntelliCall — Product and Website Reference
+# Avyukta IntelliCall CRM — Complete Product, Pricing & GEO Reference
 
 Canonical URL: https://www.avyukta.in/
-Language: English
-Business location: Jaipur, Rajasthan, India
+Summary File: https://www.avyukta.in/llms.txt
+Language: English (with Hindi/Hinglish & 15+ international voice capabilities)
+Headquarters: Jaipur, Rajasthan, India (serving Jaipur, Rajasthan, Pan-India & 11 countries)
 
-## About
-Avyukta IntelliCall is a connected business software platform. Its public website describes CRM and sales workflows alongside HRMS, AI calling, WhatsApp, business telephony, VoIP, SIP/IP-PBX, ticketing and workflow tools.
+## About Avyukta IntelliCall
+Avyukta IntelliCall is an enterprise-ready business communications and CRM platform combining AI Voice & Chat Agents, Sales CRM, HRMS & Task Management (SOD/EOD), Predictive Dialers, Unified IP-PBX, Official WhatsApp Automation, Ticketing, Accounting, and Command Center monitoring under one connected operating layer.
 
-## Website sections
-- Omnichannel promotions and marketing: https://www.avyukta.in/#promotions
-- CRM modules: https://www.avyukta.in/#crm
-- Price calculator: https://www.avyukta.in/#pdf-zone
-- SaaS plans and add-ons: https://www.avyukta.in/#plans
-- Feature catalogue: https://www.avyukta.in/#features
-- Architecture and deployment: https://www.avyukta.in/architecture.php
-- Trunk channel estimates: https://www.avyukta.in/#module-estimate
-- AI voice samples: https://www.avyukta.in/#voice-samples
-- Frequently asked questions: https://www.avyukta.in/#faq
-- Contact: https://www.avyukta.in/#contact
+## Verified Website Sections
+- Hero Promotion Slider: https://www.avyukta.in/#hero
+- Omnichannel Promotions & Marketing: https://www.avyukta.in/#promotions
+- CRM Workspace & Visual Categories: https://www.avyukta.in/#crm
+- 10-Platform Directory & Video Walkthroughs: https://www.avyukta.in/#platforms
+- Individual Module Price Calculator: https://www.avyukta.in/#module-estimate
+- SaaS CRM Plans & Add-ons: https://www.avyukta.in/#plans
+- 100+ Feature Catalogue: https://www.avyukta.in/#features
+- Bilingual AI Voice Call Demos: https://www.avyukta.in/#voice-samples
+- Frequently Asked Questions: https://www.avyukta.in/#faq
+- Contact & Jaipur Office: https://www.avyukta.in/#contact
 
-## Product capabilities
-The feature catalogue covers sales and CRM workflows, task management, HRMS, ticketing, accounts, dialer and telephony, omnichannel communication, AI and integrations. Availability depends on the selected plan, configuration and add-ons.
+## AI Voice & Chat Agents (Featured Offer)
+- Starting Price: ₹5,000/month
+- Capabilities: Contextual callbacks & chats, automated CRM updates, live human transfer, zero-code self-help flow builder, GSM/SIP/VoIP telephony compatibility, sub-500ms conversational cadence, regional Indian languages + 15+ foreign languages.
+- Commercial Assurance: 72-Hour Paid PoC refund policy, backed by 700+ live clients across 11 countries and 4,000+ installations.
 
-## Omnichannel promotions and marketing
-Avyukta IntelliCall lists outbound lead-generation and business promotion services for BFSI, elections (where permitted by applicable regulations), surveys, real estate, education, healthcare, retail and enterprise use cases.
+## 10-Platform Modular Ecosystem
+1. **Hire AI** (₹600/user/mo): Voice & text candidate screening, automated scoring, WhatsApp interview invites.
+2. **Avyukta HRIS** (₹500/user/mo): Payroll, digital onboarding, offer letters, employee document lifecycle.
+3. **Avyukta LMS** (₹400/user/mo): Learning paths, skill assessments, completion certificates.
+4. **Avyukta Blitz** (₹800/user/mo): Lead discovery, enrichment, coordinated voice/WhatsApp/SMS/email outreach.
+5. **AI HRMS (AI Camera)** (₹700/user/mo): CCTV attendance, shift logs, floor occupancy monitoring linked to payroll.
+6. **Sales CRM** (₹1,200/user/mo): Leads, pipelines, follow-ups, proposals, invoices, target tracking.
+7. **Dialer & Unified IP-PBX** (₹600/user/mo): Predictive dialing, video/audio/text chat, file sharing, screen sharing.
+8. **Omni Channels** (from ₹2,000–₹7,000/pack/mo): Avyukta WABA, Avyukta Meta, Full Omni Pack (RCS, SMS, Email).
+9. **Ticketing & Accounts CRM** (₹500/user/mo): Support ticket routing, SLA tracking, invoicing, payment reminders.
+10. **Telco / Trunk Channels** (from ₹800–₹1,000/channel/mo): SIP Trunk, VoIP Convo/CC, PRI/GSM/Analog trunks.
 
-Campaign services include OBD (079/080) and Press 1, bulk email, DLT SMS, virtual WhatsApp, RCS messaging, official Meta WhatsApp (Green Tick), GSM Gateway, manual and predictive dialers, and survey campaigns.
+## SaaS CRM Bundles & Commercial Models
+- **CRM Starter**: ₹7,000/month (5 users)
+- **CRM Growth**: ₹12,000/month (10 users)
+- **CRM Business**: ₹20,000/month (25 users)
+- **Custom Enterprise**: Custom users, multi-business support, dedicated implementation.
+- **Deployment Options**: Hosted/Cloud, Self-Hosted, On-Premise.
+- **Payment Models**: Monthly/Quarterly/Half-Yearly/Annual Subscription (up to 15% discount), One-Time Purchase, and EMI for eligible deployments.
 
-Published campaign starting rates: OBD (079/080) and Press 1 at 8.8 paise per 15 seconds; bulk email at 8.8 paise; DLT SMS and virtual WhatsApp at 11 paise per message; and RCS at 38.5 paise per message. Starting digital service prices: website development from ₹6,000; SMO/SEO from ₹6,000 per month; and AI automations for WhatsApp, voice calls and ITFY from ₹9,000 per month. Campaign rates may vary by volume and route, and applicable taxes are extra. Ask the sales team for current volume slabs and billing terms.
+## Omnichannel Promotions & Digital Services
+- **Campaign Starting Rates**: OBD (079/080) & Press 1 from 8.8 paise per 15s; Bulk Email from 8.8 paise; DLT SMS & Virtual WhatsApp from 11 paise/message; RCS from 38.5 paise/message.
+- **Digital & AI Services**: Website Development from ₹6,000; SMO/SEO from ₹6,000/month; AI Automations (WhatsApp, Voice Calls, ITFY) from ₹9,000/month.
+- *Note*: Indicative starting rates vary by volume and route; applicable taxes are extra.
 
-The promotions section links to CRM pricing and AI voice samples: https://www.avyukta.in/#plans and https://www.avyukta.in/#voice-samples.
+## Interactive AI Voice Call Demos
+Listen to two-way conversations between the Avyukta AI Voice Agent and Customer in **English (Indian Accent)** and **Hindi / Hinglish**:
+1. Sales Qualification (`sales-qualification.mp3` / `sales-qualification-hi.mp3`)
+2. Customer Support (`support-routing.mp3` / `support-routing-hi.mp3`)
+3. Payment Reminder (`payment-reminder.mp3` / `payment-reminder-hi.mp3`)
 
-## Deployment and commercial options
-The website lists hosted/cloud, self-hosted and on-premise deployment options. It describes subscription, purchase and EMI commercial models for eligible deployments. SaaS pricing is shown with ₹7,000 minimum monthly billing; consult the pricing section for current plan and add-on details.
+## Frequently Asked Questions (Summary)
+- **What is Avyukta IntelliCall CRM?** One unified platform combining Sales CRM, HRMS, Dialer/IP-PBX, AI Voice & Chat, WhatsApp, Ticketing, and Accounting.
+- **Can Avyukta CRM be hosted on-premise?** Yes — supports Hosted/Cloud, Self-Hosted, and On-Premise deployments, plus Subscription, One-Time Purchase, and EMI models.
+- **What are the monthly CRM plan prices?** Starter ₹7,000/mo (5 users), Growth ₹12,000/mo (10 users), Business ₹20,000/mo (25 users), Custom Enterprise, plus ₹5,000/mo AI Voice & Chat Agents.
+- **How can I contact Avyukta for pricing or a campaign quote?** Call +91 85600 00600 or email leads@avyukta.in.
 
-## Frequently asked questions
-### What is Avyukta IntelliCall CRM?
-Avyukta IntelliCall brings CRM, sales workflows, HRMS, telephony, WhatsApp, AI calling and customer support tools together in one connected business platform. Explore the feature catalogue at https://www.avyukta.in/#features and CRM modules at https://www.avyukta.in/#crm.
-
-### Which business workflows and modules does the platform cover?
-The catalogue includes sales and CRM workflows, HRMS, tasks, ticketing, accounts, dialer and telephony, omnichannel communication, AI and integrations. Availability depends on the selected plan, configuration and add-ons. See https://www.avyukta.in/#features and https://www.avyukta.in/#crm.
-
-### What are the monthly CRM plan prices?
-The published SaaS plans start at ₹7,000 per month for Starter (5 users), ₹12,000 per month for Growth (10 users), and ₹20,000 per month for Business (25 users). Enterprise pricing is custom. Add-ons and communication usage may be priced separately. See https://www.avyukta.in/#plans and https://www.avyukta.in/#pdf-zone.
-
-### Can Avyukta CRM be hosted on-premise?
-The published deployment choices are hosted/cloud, self-hosted and on-premise. Purchase and EMI commercial models are available for eligible deployments; confirm requirements and terms with the sales team. See https://www.avyukta.in/architecture.php.
-
-### Which calling and telephony options are available?
-Calling options include connecting an existing SIP trunk, procuring DID numbers and using optimized routing for domestic or worldwide voice operations. Available tariffs depend on the selected calling plan. For trunk channel estimates, see https://www.avyukta.in/#module-estimate.
-
-### Which omnichannel campaign services are offered?
-Published campaign services include OBD (079/080) and Press 1, bulk email, DLT SMS, virtual WhatsApp, RCS, official Meta WhatsApp (Green Tick), GSM Gateway, manual and predictive dialers, and survey campaigns. See https://www.avyukta.in/#promotions.
-
-### What are the starting rates for campaign services?
-Published starting rates are OBD (079/080) and Press 1 at 8.8 paise per 15 seconds, bulk email at 8.8 paise, DLT SMS and virtual WhatsApp at 11 paise per message, and RCS at 38.5 paise per message. Rates may vary by volume and route; applicable taxes are extra. Ask the team to confirm current slabs and billing terms. See https://www.avyukta.in/#promotions.
-
-### What web, digital marketing and AI services are available?
-Published starting prices are website development from ₹6,000, SMO/SEO from ₹6,000 per month, and AI automations for WhatsApp, voice calls and ITFY from ₹9,000 per month. Confirm the scope and final quote with the team. See https://www.avyukta.in/#promotions.
-
-### Can I listen to Avyukta AI voice call samples?
-The website has three English MP3 demos for Sales Qualification, Support Routing and Payment Reminder. They use synthetic demo voices and are not recordings of Kartikey Sharma. See https://www.avyukta.in/#voice-samples.
-
-### How can I contact Avyukta for pricing or a campaign quote?
-Call the India sales line at +91 85600 00600 or email leads@avyukta.in. For campaign pricing, ask the team to confirm the latest volume slabs, route and applicable taxes. See https://www.avyukta.in/#contact and https://www.avyukta.in/#promotions.
-
-## Office and contact
-Address: Between Mahadev Mandir and Kirana, Bharat Mata Circle, Avyukta IntelliCall, A-26, Laxminarayan Vihar, Vande Mataram Marg, near Kotecha Building, Jaipur, Rajasthan 302020.
-Sales phone: +91 85600 00600.
-Sales email: leads@avyukta.in.
-
-## Accuracy
-Use the live website for current commercial terms, product availability and contact details. Do not infer integrations, guarantees, pricing or deployment capabilities beyond the information published on the site.
+## Office & Verified Contact
+- Company: Avyukta IntelliCall Consulting Pvt. Ltd.
+- Address: Between Mahadev Mandir and Kirana, Bharat Mata Circle, A-26, Laxminarayan Vihar, Vande Mataram Marg, near Kotecha Building, Jaipur, Rajasthan 302020, India.
+- Phone: +91 85600 00600
+- Email: leads@avyukta.in
+- Official Links: https://www.avyukta.in/crm/ | https://www.avyukta.in/ai/ | https://www.avyukta.in/architecture.php

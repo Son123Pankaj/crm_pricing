@@ -184,9 +184,9 @@ export default function Hero({ onRequest }) {
                     <span className="dot" />
                     OMNICHANNEL AI • VOICE + CHAT AGENTS
                   </span>
-                  <h2 className="voice-offer-heading">
+                  <h1 className="voice-offer-heading">
                     <span className="voice-ai-badge">AI</span> Voice &amp; Chat Agents
-                  </h2>
+                  </h1>
                   <p className="voice-offer-sub">
                     Human-Like, Context-Aware Conversations
                     <br />
@@ -284,13 +284,13 @@ export default function Hero({ onRequest }) {
                   THE AVYUKTA CRM • 100+ capabilities • Modular SaaS
                 </span>
 
-                <h1>
+                <h2 className="hero-slide-title">
                   <span className="grad">Why Avyukta CRM?</span>
                   <br />
                   Because your entire business
                   <br />
                   should run on one platform.
-                </h1>
+                </h2>
 
                 <div className="usp-highlight">
                   Sales + HRMS + AI Caller + AI Chat + Dialer + VoIP + SIP + DID + IP-PBX + Ticketing + Accounting + Tasks + Staff Management
