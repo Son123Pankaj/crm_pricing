@@ -5,8 +5,8 @@ const SECTIONS = [
   { id: 'hero', label: 'Home' },
   { id: 'promotions', label: 'Promotions' },
   { id: 'crm', label: 'CRM' },
-  { id: 'pdf-zone', label: 'Calculator' },
   { id: 'platforms', label: 'Platforms' },
+  { id: 'module-estimate', label: 'Calculator' },
   { id: 'plans', label: 'Pricing' },
   { id: 'features', label: 'Features' },
   { id: 'voice-samples', label: 'AI Voice' },
@@ -331,10 +331,10 @@ export default function Navbar({ theme, onToggleTheme }) {
           <div className="mobile-menu-cta-wrap">
             <a
               className="btn primary mobile-menu-cta-btn"
-              href="#pdf-zone"
+              href="#module-estimate"
               onClick={(e) => {
                 e.preventDefault();
-                scrollTo('pdf-zone');
+                scrollTo('module-estimate');
               }}
             >
               <span>Calculate Stack</span>

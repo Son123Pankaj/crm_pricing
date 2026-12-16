@@ -26,7 +26,7 @@ export default function PricingPlans({ onOpenPurchaseModal, onLoadBundle, curren
               <li>Proposals, proforma & invoice</li>
               <li>Tickets & dashboards</li>
             </ul>
-            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(5)}>Load Starter estimate</a>
+            <a className="btn" href="#module-estimate" onClick={() => onLoadBundle(5)}>Load Starter estimate</a>
           </article>
 
           <article className="price pop">
@@ -42,7 +42,7 @@ export default function PricingPlans({ onOpenPurchaseModal, onLoadBundle, curren
               <li>Omni-channel history</li>
               <li>API access</li>
             </ul>
-            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(10)}>Load Growth estimate</a>
+            <a className="btn" href="#module-estimate" onClick={() => onLoadBundle(10)}>Load Growth estimate</a>
           </article>
 
           <article className="price">
@@ -57,7 +57,7 @@ export default function PricingPlans({ onOpenPurchaseModal, onLoadBundle, curren
               <li>Advanced dashboards</li>
               <li>Priority support</li>
             </ul>
-            <a className="btn" href="#pdf-zone" onClick={() => onLoadBundle(25)}>Load Business estimate</a>
+            <a className="btn" href="#module-estimate" onClick={() => onLoadBundle(25)}>Load Business estimate</a>
           </article>
 
           <article className="price">

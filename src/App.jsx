@@ -3,7 +3,6 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import PromotionsSection from './components/PromotionsSection';
 import CrmModules from './components/CrmModules';
-import PriceCalculator from './components/PriceCalculator';
 import Ecosystem from './components/Ecosystem';
 import EcosystemDialog from './components/EcosystemDialog';
 import PricingPlans from './components/PricingPlans';
@@ -14,6 +13,7 @@ import Footer from './components/Footer';
 import PurchaseModal from './components/PurchaseModal';
 import FloatingActions from './components/FloatingActions';
 import FloatingContactWidget from './components/FloatingContactWidget';
+import { configureModules } from './data/ecosystem';
 
 export default function App() {
   const isKnownPath = ['/', '/index.html'].includes(window.location.pathname);
@@ -28,7 +28,7 @@ export default function App() {
   const [isPurchaseModalOpen, setIsPurchaseModalOpen] = useState(false);
   const [currency, setCurrency] = useState('INR');
   const [dialog, setDialog] = useState(null);
-  const [bundleChoice, setBundleChoice] = useState({ seats: null, revision: 0 });
+  const [moduleSelection, setModuleSelection] = useState(configureModules);
   const requestDemo = context => setDialog({ context });
 
   useEffect(() => {
@@ -67,12 +67,11 @@ export default function App() {
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 
       <main>
-        <Hero onRequest={() => requestDemo('')} />
+        <Hero onRequest={requestDemo} />
         <PromotionsSection />
         <CrmModules />
-        <PriceCalculator key={bundleChoice.revision} bundleSeats={bundleChoice.seats} {...{ currency, setCurrency }} />
-        <Ecosystem {...{ currency, setCurrency }} onVideo={video => setDialog({ video })} onRequest={requestDemo} onPurchase={() => setIsPurchaseModalOpen(true)} />
-        <PricingPlans currency={currency} onLoadBundle={seats => setBundleChoice(prev => ({ seats, revision: prev.revision + 1 }))} onOpenPurchaseModal={() => setIsPurchaseModalOpen(true)} />
+        <Ecosystem {...{ currency, setCurrency }} selection={moduleSelection} setSelection={setModuleSelection} onVideo={video => setDialog({ video })} onRequest={requestDemo} onPurchase={() => setIsPurchaseModalOpen(true)} />
+        <PricingPlans currency={currency} onLoadBundle={seats => setModuleSelection(configureModules(['sales'], seats))} onOpenPurchaseModal={() => setIsPurchaseModalOpen(true)} />
         <FeatureUniverse />
         <VoiceSamples />
         <FAQSection />

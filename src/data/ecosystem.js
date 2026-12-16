@@ -1,14 +1,26 @@
 import { fxRates } from './pricingData.js';
 
 export const walkthroughs = {
-  ecosystem: { title: 'Complete Avyukta ecosystem', embed: 'https://drive.google.com/file/d/1NiGGVSAusR3K8tZgk6vre5mjPYEBxlSD/preview', url: 'https://drive.google.com/file/d/1NiGGVSAusR3K8tZgk6vre5mjPYEBxlSD/view' },
-  crm: youtube('Dialer, CRM and task management', 'tK4f87RQKQg'),
-  dialer: youtube('Predictive dialer and SaaS plans', '2WvrowNpyGc'),
-  agent: youtube('Agent workspace and softphone login', '6AXDV1mXCOs')
+  ecosystem: {
+    title: 'Complete Avyukta ecosystem',
+    tag: 'Platform Tour',
+    thumb: '/avyukta_crm_hero.png',
+    embed: 'https://drive.google.com/file/d/1NiGGVSAusR3K8tZgk6vre5mjPYEBxlSD/preview',
+    url: 'https://drive.google.com/file/d/1NiGGVSAusR3K8tZgk6vre5mjPYEBxlSD/view'
+  },
+  crm: youtube('Dialer, CRM and task management', 'tK4f87RQKQg', 'CRM Demo'),
+  dialer: youtube('Predictive dialer and SaaS plans', '2WvrowNpyGc', 'Dialer & Plans'),
+  agent: youtube('Agent workspace and softphone login', '6AXDV1mXCOs', 'Agent Console')
 };
 
-function youtube(title, id) {
-  return { title, embed: 'https://www.youtube-nocookie.com/embed/' + id, url: 'https://www.youtube.com/watch?v=' + id };
+function youtube(title, id, tag = 'Video Walkthrough') {
+  return {
+    title,
+    tag,
+    thumb: 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg',
+    embed: 'https://www.youtube-nocookie.com/embed/' + id + '?playsinline=1&autoplay=1&rel=0&modestbranding=1',
+    url: 'https://www.youtube.com/watch?v=' + id
+  };
 }
 
 export const modules = [

@@ -5,8 +5,13 @@ export default function EcosystemDialog({ video, context, onClose }) {
   const ref = useRef(null);
   useEffect(() => {
     const dialog = ref.current;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     dialog.showModal();
-    return () => dialog.close();
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      dialog.close();
+    };
   }, []);
 
   function requestDemo(event) {
@@ -29,11 +34,25 @@ export default function EcosystemDialog({ video, context, onClose }) {
       onCancel={event => { event.preventDefault(); onClose(); }}
       onClick={event => { if (event.target === ref.current) onClose(); }}>
       <div className="ecosystem-dialog-body">
-        <button type="button" className="btn dialog-dismiss" onClick={onClose} aria-label="Close dialog">×</button>
-        <h2 id="ecosystem-dialog-title">{video?.title || 'Request a sandbox or demo'}</h2>
+        <div className="ecosystem-dialog-head">
+          <h2 id="ecosystem-dialog-title">{video?.title || 'Request a sandbox or demo'}</h2>
+          <button type="button" className="btn dialog-dismiss" onClick={onClose} aria-label="Close dialog">×</button>
+        </div>
         {video ? <>
-          <iframe src={video.embed} title={video.title} allow="fullscreen; encrypted-media" allowFullScreen />
-          <a className="btn" href={video.url} target="_blank" rel="noreferrer">Open original video ↗</a>
+          <div className="ecosystem-video-wrap">
+            <iframe
+              key={video.embed}
+              src={video.embed}
+              title={video.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <div className="ecosystem-dialog-actions">
+            <a className="btn" href={video.url} target="_blank" rel="noreferrer">Open original video ↗</a>
+            <button type="button" className="btn primary" onClick={onClose}>Close player</button>
+          </div>
         </> : <form className="field" onSubmit={requestDemo}>
           {context && <p className="request-context">{context}</p>}
           <label>Choose an option<select name="offer"><option>₹500 seven-day sandbox</option><option>Free 15-minute live demo</option></select></label>

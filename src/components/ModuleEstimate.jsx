@@ -60,7 +60,7 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
     <div className="calcbox">
       <div className="kicker">Price calculator</div>
       <h2 className="module-title">Individual module calculator</h2>
-      <p className="lead">Choose your modules and set the users, packs or channels for each one. For the five-seat ₹7,000/month Starter bundle, use the <a href="#pdf-zone">CRM stack calculator</a>.</p>
+      <p className="lead">Choose your modules and set the users, packs or channels for each one. Looking for the five-seat ₹7,000/month Starter bundle? <a href="#plans">Compare CRM plans</a>.</p>
       <div className="calcgrid module-billing">
         <div className="field">
           <label htmlFor="module-cycle">Billing period</label>

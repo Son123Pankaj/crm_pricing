@@ -22,7 +22,7 @@ const FAQS = [
     answer: 'The published SaaS plans start at ₹7,000 per month for Starter (5 users), ₹12,000 per month for Growth (10 users), and ₹20,000 per month for Business (25 users). Enterprise pricing is custom. Add-ons and communication usage may be priced separately.',
     links: [
       { label: 'Compare CRM plans', href: '#plans' },
-      { label: 'Use the price calculator', href: '#pdf-zone' },
+      { label: 'Use the price calculator', href: '#module-estimate' },
     ],
   },
   {
