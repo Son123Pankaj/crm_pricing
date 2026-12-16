@@ -30,7 +30,7 @@ export default function EcosystemDialog({ video, context, onClose }) {
   }
 
   return (
-    <dialog ref={ref} className="ecosystem-dialog" aria-labelledby="ecosystem-dialog-title"
+    <dialog ref={ref} className={`ecosystem-dialog${video ? ' is-video' : ''}`} aria-labelledby="ecosystem-dialog-title"
       onCancel={event => { event.preventDefault(); onClose(); }}
       onClick={event => { if (event.target === ref.current) onClose(); }}>
       <div className="ecosystem-dialog-body">

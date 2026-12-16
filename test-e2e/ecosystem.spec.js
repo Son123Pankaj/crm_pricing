@@ -63,6 +63,7 @@ test('mobile menu, theme, video and feature search', async ({ page }) => {
   const dialogBox = await videoDialog.boundingBox();
   expect(dialogBox.x).toBeGreaterThanOrEqual(0);
   expect(dialogBox.x + dialogBox.width).toBeLessThanOrEqual(391);
+  expect(dialogBox.height).toBeGreaterThanOrEqual(800);
   await page.getByRole('button', { name: 'Close dialog' }).click();
   await expect(page.locator('.ecosystem-dialog iframe')).toHaveCount(0);
   await page.getByRole('button', { name: '▶ Dialer, CRM and task management' }).click();
