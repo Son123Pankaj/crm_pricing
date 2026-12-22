@@ -1,12 +1,9 @@
 import { useState, useRef } from 'react';
 import { billingOptions, fxRates, purchaseModels } from '../data/pricingData';
-import { modules, presets, configureModules, formatMoney, moduleQuote } from '../data/ecosystem';
+import { modules, presets, configureModules, formatMoney, modulePricing, moduleQuote } from '../data/ecosystem';
 import { CONTACTS, buildWaHref } from '../data/contacts';
 
-export default function ModuleEstimate({ selection, setSelection, currency, setCurrency, onRequest, onPurchase }) {
-  const [cycle, setCycle] = useState('1');
-  const [gst, setGst] = useState(false);
-  const [email, setEmail] = useState('');
+export default function ModuleEstimate({ selection, setSelection, currency, setCurrency, cycle, setCycle, gst, setGst, onRequest, onPurchase }) {
   const [pdfStatus, setPdfStatus] = useState('');
   const printable = useRef(null);
   const billing = billingOptions.find(b => b.value === cycle);
@@ -29,7 +26,7 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
   const crmOnly = quote.lines.length === 1 && selection.sales.selected;
 
   function update(id, changes) {
-    setSelection(prev => ({ ...prev, [id]: { ...prev[id], ...changes } }));
+    setSelection(prev => ({ ...prev, [id]: { ...prev[id], bundleSeats: undefined, ...changes } }));
   }
 
   function exportCsv() {
@@ -49,7 +46,15 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
     setPdfStatus('Preparing PDF…');
     try {
       const { default: html2pdf } = await import('html2pdf.js');
-      await html2pdf().set({ filename: 'Avyukta_Module_Estimate.pdf', margin: 10, html2canvas: { scale: 2, backgroundColor: getComputedStyle(document.body).backgroundColor } }).from(printable.current).save();
+      await html2pdf().set({
+        filename: 'Avyukta_Module_Estimate.pdf',
+        margin: 10,
+        html2canvas: {
+          scale: 2,
+          backgroundColor: '#fff',
+          onclone: doc => doc.documentElement.setAttribute('data-theme', 'light')
+        }
+      }).from(printable.current).save();
       setPdfStatus('');
     } catch {
       setPdfStatus('Download failed. Please try again.');
@@ -87,10 +92,11 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
       {modules.map(m => {
         const state = selection[m.id];
         const unit = m.unit || 'user';
+        const pricing = modulePricing(m, state);
         return <div className="addoncheck module-option" key={m.id}>
           <label className="module-toggle">
             <input type="checkbox" aria-label={m.name} checked={state.selected} onChange={e => update(m.id, { selected: e.target.checked })} />
-            <span>{m.name}<strong>{money(m.options?.[state.option].rate ?? m.rate)} / {unit} per month</strong></span>
+            <span>{m.name}<strong>{state.bundleSeats && pricing.name + ' · '}{money(pricing.rate)} / {unit} per month</strong></span>
           </label>
           {state.selected && <div className="field module-quantity">
             {m.options && <select aria-label={m.name + ' option'} value={state.option} onChange={e => update(m.id, { option: Number(e.target.value) })}>
@@ -113,7 +119,7 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
       <label className="module-gst"><input type="checkbox" checked={gst} onChange={e => setGst(e.target.checked)} /> Include estimated 18% GST</label>
       <div className="discount"><b>Billing discounts</b> · Quarterly 5% · Half yearly 10% · Annual 15%</div>
     </div>
-    <div className="totalbox module-summary" id="module-summary">
+    <div className="totalbox module-summary" id="module-summary" tabIndex={-1} role="region" aria-label="Estimate cart">
       <div ref={printable} className="module-print">
         <div className="live" data-html2canvas-ignore><i /> LIVE PRICE</div>
         <h3>{billing.months === 1 ? 'Estimated monthly price' : 'Estimated price for ' + period}</h3>
@@ -126,14 +132,12 @@ export default function ModuleEstimate({ selection, setSelection, currency, setC
       {!!buyPlan && <p>Compare <button className="eco-link" onClick={onPurchase}>{buyPlan.model} purchase terms</button> at {money(licenseCost)} one time for {buyPlan.seats.toLowerCase().includes('unlimited') ? 'unlimited users' : buyPlan.seats + ' seats'}.
         {crmOnly && ' The licence price equals about ' + Math.ceil(licenseCost / (quote.monthly * billing.factor)) + ' months of this CRM subscription before tax.'} Hosting, support and usage can change the comparison.</p>}
       {quote.lines.length > 0 && <div className="module-export">
-        <form className="lead-capture-box" onSubmit={e => { e.preventDefault(); window.location.href = 'mailto:' + CONTACTS.email.actual + '?cc=' + encodeURIComponent(email.trim()) + '&subject=Avyukta%20module%20estimate&body=' + encodeURIComponent(summary); }}>
-          <label className="sr-only" htmlFor="module-email">Email copy (optional)</label>
-          <input id="module-email" type="email" placeholder="Email copy (optional)" value={email} onChange={e => setEmail(e.target.value)} />
+        <div className="lead-capture-box">
           <div className="btn-group">
-            <button className="btn primary">Open email draft</button>
+            <button type="button" className="btn primary" onClick={() => onRequest(summary, 'Module estimate')}>Send estimate enquiry</button>
             <button type="button" className="btn" disabled={pdfStatus === 'Preparing PDF…'} onClick={exportPdf}>Download module PDF</button>
           </div>
-        </form>
+        </div>
         <div className="eco-actions"><button className="btn" onClick={exportCsv}>Export CSV</button>
           <a className="btn wa" href={buildWaHref(CONTACTS.aiBot.whatsapp, summary)} target="_blank" rel="noreferrer">Share on WhatsApp</a></div>
         {pdfStatus && <p role="status">{pdfStatus}</p>}

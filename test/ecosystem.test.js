@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { configureModules, moduleQuote, presets } from '../src/data/ecosystem.js';
+import { configureBundle, configureModules, moduleQuote, presets } from '../src/data/ecosystem.js';
 import { calculateQuoteTotals } from '../src/data/pricingData.js';
 
 test('CRM bundle, seat tiers and individual modules retain their respective prices', () => {
@@ -27,4 +27,15 @@ test('HR estimate counts suggested tokens once per selected module', () => {
   const quote = moduleQuote(configureModules(ids, qty), 1, 1, false);
   assert.equal(quote.monthly, 11000);
   assert.equal(quote.tokens, 21000);
+});
+
+test('loaded bundles keep their advertised price with add-ons, discount and tax', () => {
+  const selection = configureBundle(25);
+  selection.hris = { ...selection.hris, selected: true, qty: 2 };
+  const quote = moduleQuote(selection, 3, 0.95, true);
+  assert.equal(quote.monthly, 21000);
+  assert.equal(quote.total, 70623);
+  assert.equal(quote.lines.find(line => line.name === 'CRM Business bundle').rate, 800);
+  selection.sales.qty = 24;
+  assert.equal(moduleQuote(selection, 1, 1, false).monthly, 29800);
 });

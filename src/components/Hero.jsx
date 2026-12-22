@@ -87,7 +87,7 @@ export default function Hero({ onRequest }) {
   };
 
   const handleKeyDown = (event) => {
-    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (lightboxOpen || event.altKey || event.ctrlKey || event.metaKey) return;
     if (event.key === 'ArrowLeft') {
       event.preventDefault();
       goToSlide(activeSlide - 1);
@@ -104,7 +104,7 @@ export default function Hero({ onRequest }) {
   };
 
   const handleTouchStart = (event) => {
-    touchStartRef.current = event.touches.length === 1 ? event.touches[0] : null;
+    touchStartRef.current = !lightboxOpen && event.touches.length === 1 ? event.touches[0] : null;
   };
 
   const handleTouchEnd = (event) => {
@@ -222,7 +222,7 @@ export default function Hero({ onRequest }) {
                   <button
                     type="button"
                     className="voice-demo-cta"
-                    onClick={() => onRequest('AI Voice & Chat Agents Live Demo')}
+                    onClick={() => onRequest('AI Voice & Chat Agents Live Demo', 'Free 15-minute live demo')}
                   >
                     <span className="voice-demo-play" aria-hidden="true">
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">

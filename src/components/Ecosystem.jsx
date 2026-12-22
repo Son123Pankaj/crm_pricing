@@ -4,7 +4,8 @@ import { modules, walkthroughs } from '../data/ecosystem';
 
 const platforms = modules.filter(m => m.group);
 
-export default function Ecosystem({ currency, setCurrency, selection, setSelection, onVideo, onRequest, onPurchase }) {
+export default function Ecosystem({ onVideo, ...estimateProps }) {
+  const { setSelection } = estimateProps;
   const [group, setGroup] = useState('All platforms');
   return <section id="platforms" className="section">
     <div className="container">
@@ -78,7 +79,7 @@ export default function Ecosystem({ currency, setCurrency, selection, setSelecti
           </button>
         ))}
       </div>
-      <ModuleEstimate {...{ currency, setCurrency, selection, setSelection, onRequest, onPurchase }} />
+      <ModuleEstimate {...estimateProps} />
     </div>
   </section>;
 }

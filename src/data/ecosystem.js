@@ -1,4 +1,4 @@
-import { fxRates } from './pricingData.js';
+import { crmBundles, fxRates } from './pricingData.js';
 
 export const walkthroughs = {
   ecosystem: {
@@ -49,18 +49,28 @@ export function configureModules(ids = ['sales'], qty = 5) {
   return Object.fromEntries(modules.map(({ id }) => [id, { selected: ids.includes(id), qty, option: 0 }]));
 }
 
+export function configureBundle(seats) {
+  const selection = configureModules(['sales'], seats);
+  selection.sales.bundleSeats = seats;
+  return selection;
+}
+
 export function formatMoney(amountINR, currency) {
   const { sym, rate } = fxRates[currency];
   return sym + (amountINR * rate).toLocaleString(currency === 'INR' ? 'en-IN' : 'en-US', { maximumFractionDigits: 2 });
 }
 
+export function modulePricing(module, state) {
+  const bundle = module.id === 'sales' && state.bundleSeats === Number(state.qty) && crmBundles[state.bundleSeats];
+  if (bundle) return { name: bundle.name + ' bundle', rate: bundle.price / state.bundleSeats };
+  const variant = module.options?.[state.option];
+  return { name: variant ? module.name + ' — ' + variant.name : module.name, rate: variant?.rate ?? module.rate };
+}
+
 export function moduleQuote(selection, months, factor, includeGst) {
   const lines = modules.filter(m => selection[m.id].selected).map(m => {
-    const { option } = selection[m.id];
+    const { name, rate } = modulePricing(m, selection[m.id]);
     const qty = Math.max(1, Math.min(5000, Number(selection[m.id].qty) || 1));
-    const variant = m.options?.[option];
-    const rate = variant?.rate ?? m.rate;
-    const name = variant ? m.name + ' — ' + variant.name : m.name;
     return { name, qty, unit: m.unit || 'user', rate, monthly: qty * rate, tokens: m.tokens };
   });
   const monthly = lines.reduce((sum, line) => sum + line.monthly, 0);

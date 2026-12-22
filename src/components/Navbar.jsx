@@ -39,7 +39,7 @@ function ChevronRightIcon() {
   );
 }
 
-export default function Navbar({ theme, onToggleTheme }) {
+export default function Navbar({ theme, onToggleTheme, cartCount }) {
   const [activeSection, setActiveSection] = useState('hero');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const headerRef = useRef(null);
@@ -226,6 +226,13 @@ export default function Navbar({ theme, onToggleTheme }) {
 
         {/* Action Controls in the Same Line */}
         <div className="navright">
+          <a className="navbtn cart-link" href="#module-summary" onClick={() => setMobileMenuOpen(false)}
+            aria-label={`View estimate cart, ${cartCount} selected ${cartCount === 1 ? 'module' : 'modules'}`}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M2 3h3l3 12h11l3-9H6" /><circle cx="9" cy="20" r="1" /><circle cx="18" cy="20" r="1" />
+            </svg>
+            <span className="btn-text">Cart</span><span>{cartCount}</span>
+          </a>
           <a
             className="navbtn wa nav-action-btn"
             href={CONTACTS.aiBot.whatsapp}

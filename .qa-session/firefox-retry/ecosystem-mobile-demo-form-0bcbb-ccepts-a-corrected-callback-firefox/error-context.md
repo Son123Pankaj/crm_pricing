@@ -1,0 +1,1559 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: ecosystem.spec.js >> mobile demo form blocks invalid entries and accepts a corrected callback
+- Location: test-e2e\ecosystem.spec.js:109:1
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Avyukta IntelliCall home" [ref=e6] [cursor=pointer]:
+        - /url: "#hero"
+        - img "Avyukta IntelliCall" [ref=e7]
+      - generic [ref=e8]:
+        - button "Switch to dark mode" [ref=e9] [cursor=pointer]
+        - button "Open section menu" [ref=e12] [cursor=pointer]
+  - main [ref=e15]:
+    - region "Featured Avyukta CRM and AI Voice Promotions" [ref=e16]:
+      - 'group "1 of 2: AI Voice & Chat Agents" [ref=e22]':
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - generic [ref=e27]: OMNICHANNEL AI • VOICE + CHAT AGENTS
+              - heading "AI Voice & Chat Agents" [level=1] [ref=e29]:
+                - generic [ref=e30]: AI
+                - text: Voice & Chat Agents
+              - paragraph [ref=e31]: Human-Like, Context-Aware ConversationsThat Drive Real Business Results!
+            - list "AI Voice and Chat Capabilities" [ref=e32]:
+              - listitem [ref=e33]:
+                - generic [ref=e35]:
+                  - strong [ref=e36]: Contextual Callbacks & Chats
+                  - generic [ref=e37]: Follow up at the right time, with full CRM context.
+              - listitem [ref=e38]:
+                - generic [ref=e40]:
+                  - strong [ref=e41]: Automated CRM Updates
+                  - generic [ref=e42]: Calls, chats, notes and dispositions logged automatically.
+              - listitem [ref=e43]:
+                - generic [ref=e45]:
+                  - strong [ref=e46]: Live Human Transfer
+                  - generic [ref=e47]: Seamless warm handoff to your live team anytime.
+              - listitem [ref=e48]:
+                - generic [ref=e50]:
+                  - strong [ref=e51]: Self-Help Flow Builder
+                  - generic [ref=e52]: Design and launch AI call or chat flows without code.
+              - listitem [ref=e53]:
+                - generic [ref=e55]:
+                  - strong [ref=e56]: GSM, SIP & VoIP Platforms
+                  - generic [ref=e57]: Backed by 18+ years of telecom reliability and legacy.
+              - listitem [ref=e58]:
+                - generic [ref=e60]:
+                  - strong [ref=e61]: Dozens of Regional Indian Languages
+                  - generic [ref=e62]: Hindi, English, regional Indian & 15+ foreign languages.
+            - generic [ref=e63]:
+              - link "Start @ ₹5,000 /Month" [ref=e64] [cursor=pointer]:
+                - /url: "#plans"
+                - generic [ref=e65]: Start @
+                - generic [ref=e66]:
+                  - generic [ref=e67]: ₹5,000
+                  - emphasis [ref=e68]: /Month
+              - button "FREE Live Demo!" [ref=e69] [cursor=pointer]:
+                - generic [ref=e73]:
+                  - generic [ref=e74]: FREE
+                  - generic [ref=e75]: Live Demo!
+            - complementary "Avyukta trust highlights" [ref=e76]:
+              - generic [ref=e79]:
+                - strong [ref=e80]: 700+
+                - generic [ref=e81]: Live Clients Across 11 Countries
+              - generic [ref=e84]:
+                - strong [ref=e85]: 4,000+
+                - generic [ref=e86]: Enterprise Installations
+              - generic [ref=e89]:
+                - strong [ref=e90]: 72-Hour
+                - generic [ref=e91]: Paid PoC Refund Policy
+              - generic [ref=e94]:
+                - strong [ref=e95]: 15+
+                - generic [ref=e96]: Foreign & Indian Languages
+          - generic:
+            - generic:
+              - img "Avyukta AI Voice and Chat specialist wearing a headset with global connectivity graphic"
+      - generic [ref=e97]:
+        - button "Previous promotion" [ref=e98] [cursor=pointer]
+        - button "Show promotion 1, AI Voice & Chat Agents" [ref=e101] [cursor=pointer]
+        - button "Show promotion 2, Why Avyukta CRM?" [ref=e102] [cursor=pointer]
+        - button "Resume automatic rotation" [ref=e103] [cursor=pointer]
+        - button "Next promotion" [ref=e106] [cursor=pointer]
+      - generic [ref=e109]: AI Voice & Chat Agents, 1 of 2
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - generic [ref=e114]: Reach More · Generate Leads · Convert Faster
+          - heading "Omnichannel Promotions & Marketing" [level=2] [ref=e115]
+          - paragraph [ref=e116]: Outbound lead generation and business promotions for BFSI, elections, surveys and multiple industries.
+        - link "Request campaign rates" [ref=e117] [cursor=pointer]:
+          - /url: https://wa.me/918560000600?text=Hi%20Avyukta%2C%20please%20share%20the%20latest%20volume%20slabs%20and%20route%20details%20for%20omnichannel%20campaigns.
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]: Campaigns
+            - heading "Starting rates" [level=3] [ref=e122]
+          - generic [ref=e123]: Starting prices; ask us for volume slabs
+        - generic [ref=e124]:
+          - article [ref=e125]:
+            - generic [aria-hidden] [ref=e126]: ☎
+            - heading "OBD (079/080) & Press 1" [level=4] [ref=e127]
+            - paragraph [ref=e128]: Outbound voice campaigns
+            - generic [ref=e129]:
+              - strong [ref=e130]: 8.8p
+              - generic [ref=e131]: per 15 seconds
+          - article [ref=e132]:
+            - generic [aria-hidden] [ref=e133]: ✉
+            - heading "Bulk Email" [level=4] [ref=e134]
+            - paragraph [ref=e135]: Bulk email campaigns
+            - generic [ref=e136]:
+              - strong [ref=e137]: 8.8p
+              - generic [ref=e138]: starting rate
+          - article [ref=e139]:
+            - generic [aria-hidden] [ref=e140]: ◉
+            - heading "DLT SMS & Virtual WhatsApp" [level=4] [ref=e141]
+            - paragraph [ref=e142]: High-reach messaging campaigns
+            - generic [ref=e143]:
+              - strong [ref=e144]: 11p
+              - generic [ref=e145]: per message
+          - article [ref=e146]:
+            - generic [aria-hidden] [ref=e147]: ▣
+            - heading "RCS Messaging" [level=4] [ref=e148]
+            - paragraph [ref=e149]: Rich, interactive messaging
+            - generic [ref=e150]:
+              - strong [ref=e151]: 38.5p
+              - generic [ref=e152]: per message
+        - paragraph [ref=e153]: Rates are indicative starting prices and may vary by volume and route; applicable taxes extra. Confirm the current slab and billing terms with our team.
+      - generic [ref=e154]:
+        - article [ref=e155]:
+          - generic [ref=e156]: Campaign channels
+          - heading "More ways to reach your audience" [level=3] [ref=e157]
+          - generic [ref=e158]:
+            - generic [ref=e159]: Official Meta WhatsApp (Green Tick)
+            - generic [ref=e160]: GSM Gateway
+            - generic [ref=e161]: Manual Dialer
+            - generic [ref=e162]: Predictive Dialer
+            - generic [ref=e163]: Survey Campaigns
+        - article [ref=e164]:
+          - generic [ref=e165]: Built for multiple industries
+          - heading "One platform, many use cases" [level=3] [ref=e166]
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - strong [ref=e169]: BFSI
+              - generic [ref=e170]: Banking, finance, loans & insurance
+            - generic [ref=e171]:
+              - strong [ref=e172]: Lead Generation
+              - generic [ref=e173]: Find and engage new prospects
+            - generic [ref=e174]:
+              - strong [ref=e175]: Real Estate
+              - generic [ref=e176]: Property enquiries and follow-ups
+            - generic [ref=e177]:
+              - strong [ref=e178]: Education
+              - generic [ref=e179]: Reach students and institutions
+            - generic [ref=e180]:
+              - strong [ref=e181]: Healthcare
+              - generic [ref=e182]: Patient and service outreach
+            - generic [ref=e183]:
+              - strong [ref=e184]: Retail & Enterprise
+              - generic [ref=e185]: Customer and business campaigns
+            - generic [ref=e186]:
+              - strong [ref=e187]: Election Campaigns
+              - generic [ref=e188]: Where permitted by applicable regulations
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - generic [ref=e191]: Web, Digital & AI
+          - heading "Build your digital presence and automate outreach" [level=3] [ref=e192]
+          - paragraph [ref=e193]: Starting options for web development, digital marketing and AI automation.
+        - generic [ref=e194]:
+          - article [ref=e195]:
+            - heading "Website Development" [level=4] [ref=e196]
+            - generic [ref=e197]:
+              - strong [ref=e198]: ₹6,000
+              - generic [ref=e199]: Starting price
+          - article [ref=e200]:
+            - heading "SMO / SEO" [level=4] [ref=e201]
+            - generic [ref=e202]:
+              - strong [ref=e203]: ₹6,000
+              - generic [ref=e204]: Starting price / month
+          - article [ref=e205]:
+            - heading "AI Automations" [level=4] [ref=e206]
+            - paragraph [ref=e207]: WhatsApp, voice calls & ITFY
+            - generic [ref=e208]:
+              - strong [ref=e209]: ₹9,000
+              - generic [ref=e210]: Starting price / month
+      - generic "Campaign platform benefits" [ref=e211]:
+        - generic [ref=e212]:
+          - generic [aria-hidden] [ref=e213]: ✦
+          - strong [ref=e214]: Multiple channels, one integrated platform
+        - generic [ref=e215]:
+          - generic [aria-hidden] [ref=e216]: ↗
+          - strong [ref=e217]: Campaign execution & automation
+        - generic [ref=e218]:
+          - generic [aria-hidden] [ref=e219]: ▥
+          - strong [ref=e220]: CRM integration & performance analytics
+        - generic [ref=e221]:
+          - generic [aria-hidden] [ref=e222]: ✓
+          - strong [ref=e223]: Scalable, reliable support
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - heading "Explore campaigns or continue to CRM pricing & samples." [level=3] [ref=e226]
+          - paragraph [ref=e227]: Get a volume-based campaign quote, or compare the CRM plans and AI voice demos.
+        - generic [ref=e228]:
+          - link "Ask for volume slabs" [ref=e229] [cursor=pointer]:
+            - /url: https://wa.me/918560000600?text=Hi%20Avyukta%2C%20please%20share%20the%20latest%20volume%20slabs%20and%20route%20details%20for%20omnichannel%20campaigns.
+          - link "Explore CRM pricing" [ref=e230] [cursor=pointer]:
+            - /url: "#plans"
+          - link "Listen to AI samples" [ref=e231] [cursor=pointer]:
+            - /url: "#voice-samples"
+    - generic [ref=e233]:
+      - generic [ref=e234]: One Platform. Not Ten Subscriptions.
+      - heading "Everything your business needs — connected." [level=2] [ref=e235]
+      - paragraph [ref=e236]: Avyukta CRM brings your front office, workforce, communications, AI and back office into one operating environment. The public Avyukta architecture supports hosted/cloud and on-premise deployments, while the commercial portal supports rental and one-time purchase models.
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - text: Sales CRM
+          - generic [ref=e239]: Leads • pipeline • follow-ups • targets
+        - generic [ref=e240]:
+          - text: HRMS
+          - generic [ref=e241]: Attendance • staff • payroll • productivity
+        - generic [ref=e242]:
+          - text: AI Caller + AI Chat
+          - generic [ref=e243]: Voice AI • chat AI • qualification • handover
+        - generic [ref=e244]:
+          - text: Dialer
+          - generic [ref=e245]: Manual • preview • progressive • predictive
+        - generic [ref=e246]:
+          - text: Unified IP PBX
+          - generic [ref=e247]: Video • Audio • Text • File Upload • Screen Sharing
+        - generic [ref=e248]:
+          - text: VoIP / SIP / DID
+          - generic [ref=e249]: Voice infrastructure • channels • numbers
+        - generic [ref=e250]:
+          - text: Ticketing
+          - generic [ref=e251]: Routing • SLA • escalation • closure
+        - generic [ref=e252]:
+          - text: Accounting
+          - generic [ref=e253]: Invoices • payments • SoA • billing
+        - generic [ref=e254]:
+          - text: Task Management
+          - generic [ref=e255]: KRA • SOD • priority • reschedule
+        - generic [ref=e256]:
+          - text: Staff Management
+          - generic [ref=e257]: Performance • attendance • controls
+      - generic [ref=e258]:
+        - complementary [ref=e259]:
+          - generic [ref=e260]:
+            - generic [ref=e261]: EXPLORE PLATFORM
+            - heading "Categories" [level=3] [ref=e262]
+          - 'button "Select platform category, current: CRM" [ref=e263] [cursor=pointer]':
+            - generic [ref=e264]: "01"
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - generic [ref=e267]: CRM
+                - generic [ref=e268]: 5 views
+              - generic [ref=e269]: Customer Platform
+          - generic [ref=e272]:
+            - generic [ref=e273]: MORE TO EXPLORE
+            - navigation "More platform categories" [ref=e274]:
+              - link "Built for Multiple Industries" [ref=e275] [cursor=pointer]:
+                - /url: "#industry-use-cases"
+              - link "Web, Digital & AI" [ref=e276] [cursor=pointer]:
+                - /url: "#web-digital-ai"
+        - tabpanel "01 CRM 5 views Customer Platform" [ref=e277]:
+          - generic [ref=e278]:
+            - heading "Customer Relationship Management (CRM) & Features" [level=3] [ref=e279]
+            - tablist "CRM snapshots" [ref=e280]:
+              - tab "1. Single Lead View" [selected] [ref=e281] [cursor=pointer]
+              - tab "2. Unified CRM Suite" [ref=e282] [cursor=pointer]
+              - tab "3. Prospect Timeline" [ref=e283] [cursor=pointer]
+              - tab "4. Light & Dark Workspace" [ref=e284] [cursor=pointer]
+              - tab "5. CRM Work Matrix" [ref=e285] [cursor=pointer]
+            - generic "CRM key features" [ref=e286]:
+              - generic [ref=e287]: ✓ Lead Score & History
+              - generic [ref=e288]: ✓ One-Click Call / WABA
+              - generic [ref=e289]: ✓ Case Comments & Docs
+          - generic [ref=e290]:
+            - 'button "Inspect Fullscreen: 1. Single Lead View" [ref=e291] [cursor=pointer]'
+            - button "Click to inspect 1. Single Lead View":
+              - img "Avyukta CRM Single Lead View with Omni-Channel Actions and Case Comments"
+            - generic [ref=e294]:
+              - generic [ref=e295]: "FEATURE INSIGHT:"
+              - generic [ref=e296]: Trigger AI Call, Dialer, Meta, WABA, Email, Proposals, Invoices, and Tickets from one unified customer record.
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - generic [ref=e299]: Deployment freedom
+          - heading "Choose where Avyukta runs." [level=3] [ref=e300]
+          - generic [ref=e301]:
+            - generic [ref=e302]:
+              - heading "☁ Hosted" [level=3] [ref=e303]
+              - paragraph [ref=e304]: We host and manage the environment.
+            - generic [ref=e305]:
+              - heading "⌘ Self-Hosted" [level=3] [ref=e306]
+              - paragraph [ref=e307]: Run Avyukta in your own cloud infrastructure.
+            - generic [ref=e308]:
+              - heading "▣ On-Premise" [level=3] [ref=e309]
+              - paragraph [ref=e310]: Deploy within your own premises and network.
+        - generic [ref=e311]:
+          - generic [ref=e312]: Commercial freedom
+          - heading "Choose how you pay." [level=3] [ref=e313]
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - heading "↻ Subscription" [level=3] [ref=e316]
+              - paragraph [ref=e317]: Predictable recurring SaaS model.
+            - generic [ref=e318]:
+              - heading "▣ Purchase" [level=3] [ref=e319]
+              - paragraph [ref=e320]: One-time software acquisition option.
+            - generic [ref=e321]:
+              - heading "◫ EMI" [level=3] [ref=e322]
+              - paragraph [ref=e323]: Spread eligible software investment over EMI.
+    - generic [ref=e325]:
+      - generic [ref=e326]: Platform directory
+      - heading "AI, workforce and CRM platforms" [level=2] [ref=e327]
+      - paragraph [ref=e328]: Explore each platform, watch a walkthrough or add modules to an itemised estimate.
+      - generic "Platform filters" [ref=e329]:
+        - button "All platforms (9)" [pressed] [ref=e330] [cursor=pointer]
+        - button "AI & HR (5)" [ref=e331] [cursor=pointer]
+        - button "Core CRM & voice (4)" [ref=e332] [cursor=pointer]
+      - generic [ref=e333]:
+        - article [ref=e334]:
+          - heading "Hire AI" [level=3] [ref=e335]
+          - paragraph [ref=e336]: Screen candidates with voice and text interviews, score responses and send WhatsApp invitations.
+          - generic [ref=e337]: Suggested monthly AI tokens · 8,000
+          - generic [ref=e338]:
+            - link "Product details ↗" [ref=e339] [cursor=pointer]:
+              - /url: https://www.avyukta.in/aihire
+            - button "Walkthrough" [ref=e340] [cursor=pointer]
+          - link "Add to module estimate" [ref=e341] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e342]:
+          - heading "Avyukta HRIS" [level=3] [ref=e343]
+          - paragraph [ref=e344]: Manage payroll, digital onboarding, offer letters and employee documents.
+          - generic [ref=e345]: Suggested monthly AI tokens · 2,000
+          - generic [ref=e346]:
+            - link "Product details ↗" [ref=e347] [cursor=pointer]:
+              - /url: https://www.avyukta.in/crm
+            - button "Walkthrough" [ref=e348] [cursor=pointer]
+          - link "Add to module estimate" [ref=e349] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e350]:
+          - heading "Avyukta LMS" [level=3] [ref=e351]
+          - paragraph [ref=e352]: Build learning paths, assess skills and issue completion certificates.
+          - generic [ref=e353]: Suggested monthly AI tokens · 3,000
+          - generic [ref=e354]:
+            - link "Product details ↗" [ref=e355] [cursor=pointer]:
+              - /url: https://www.avyukta.in/crm
+            - button "Walkthrough" [ref=e356] [cursor=pointer]
+          - link "Add to module estimate" [ref=e357] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e358]:
+          - heading "Avyukta Blitz" [level=3] [ref=e359]
+          - paragraph [ref=e360]: Discover and enrich leads, then coordinate outreach across voice, WhatsApp, SMS and email.
+          - generic [ref=e361]: Suggested monthly AI tokens · 10,000
+          - generic [ref=e362]:
+            - link "Product details ↗" [ref=e363] [cursor=pointer]:
+              - /url: https://www.avyukta.in/promotions
+            - button "Walkthrough" [ref=e364] [cursor=pointer]
+          - link "Add to module estimate" [ref=e365] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e366]:
+          - heading "AI HRMS (AI Camera)" [level=3] [ref=e367]
+          - paragraph [ref=e368]: Connect CCTV attendance, shift logs and occupancy monitoring to payroll.
+          - generic [ref=e369]: Suggested monthly AI tokens · 8,000
+          - generic [ref=e370]:
+            - link "Product details ↗" [ref=e371] [cursor=pointer]:
+              - /url: https://www.avyukta.in/2026
+            - button "Walkthrough" [ref=e372] [cursor=pointer]
+          - link "Add to module estimate" [ref=e373] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e374]:
+          - heading "Sales CRM" [level=3] [ref=e375]
+          - paragraph [ref=e376]: Track leads, sales pipelines, follow-ups and targets.
+          - generic [ref=e377]: Suggested monthly AI tokens · 3,000
+          - generic [ref=e378]:
+            - link "Product details ↗" [ref=e379] [cursor=pointer]:
+              - /url: https://avyukta.in/features/
+            - button "Walkthrough" [ref=e380] [cursor=pointer]
+          - link "Add to module estimate" [ref=e381] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e382]:
+          - heading "Dialer & Unified IP-PBX" [level=3] [ref=e383]
+          - paragraph [ref=e384]: Use predictive dialing, video, audio, text chat, file uploads and screen sharing.
+          - generic [ref=e385]: Suggested monthly AI tokens · 5,000
+          - generic [ref=e386]:
+            - link "Product details ↗" [ref=e387] [cursor=pointer]:
+              - /url: https://www.avyukta.in/domestic
+            - button "Walkthrough" [ref=e388] [cursor=pointer]
+          - link "Add to module estimate" [ref=e389] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e390]:
+          - heading "Omni Channels" [level=3] [ref=e391]
+          - paragraph [ref=e392]: Connect WABA, Meta, RCS, SMS and email to customer records.
+          - generic [ref=e393]: Suggested monthly AI tokens · 5,000
+          - generic [ref=e394]:
+            - link "Product details ↗" [ref=e395] [cursor=pointer]:
+              - /url: https://wa.avyukta.in/
+            - button "Walkthrough" [ref=e396] [cursor=pointer]
+          - link "Add to module estimate" [ref=e397] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e398]:
+          - heading "Ticketing & Accounts CRM" [level=3] [ref=e399]
+          - paragraph [ref=e400]: Route support tickets, track SLAs, issue invoices and send payment reminders.
+          - generic [ref=e401]: Suggested monthly AI tokens · 2,000
+          - generic [ref=e402]:
+            - link "Product details ↗" [ref=e403] [cursor=pointer]:
+              - /url: https://avyukta.in/brochure
+            - button "Walkthrough" [ref=e404] [cursor=pointer]
+          - link "Add to module estimate" [ref=e405] [cursor=pointer]:
+            - /url: "#module-estimate"
+      - generic [ref=e411]:
+        - heading "Product walkthroughs" [level=3] [ref=e412]
+        - paragraph [ref=e413]: Tap any video card to watch the walkthrough demo right on mobile or desktop.
+      - generic [ref=e414]:
+        - button "▶ Complete Avyukta ecosystem" [ref=e415] [cursor=pointer]:
+          - generic [ref=e416]: Platform Tour
+          - generic [ref=e425]:
+            - strong [ref=e426]: Complete Avyukta ecosystem
+            - generic [ref=e427]: Watch video
+        - button "▶ Dialer, CRM and task management" [ref=e431] [cursor=pointer]:
+          - generic [ref=e432]: CRM Demo
+          - generic [ref=e441]:
+            - strong [ref=e442]: Dialer, CRM and task management
+            - generic [ref=e443]: Watch video
+        - button "▶ Predictive dialer and SaaS plans" [ref=e447] [cursor=pointer]:
+          - generic [ref=e448]: Dialer & Plans
+          - generic [ref=e457]:
+            - strong [ref=e458]: Predictive dialer and SaaS plans
+            - generic [ref=e459]: Watch video
+        - button "▶ Agent workspace and softphone login" [ref=e463] [cursor=pointer]:
+          - generic [ref=e464]: Agent Console
+          - generic [ref=e473]:
+            - strong [ref=e474]: Agent workspace and softphone login
+            - generic [ref=e475]: Watch video
+      - generic [ref=e479]:
+        - generic [ref=e480]:
+          - generic [ref=e481]: Price calculator
+          - heading "Individual module calculator" [level=2] [ref=e482]
+          - paragraph [ref=e483]:
+            - text: Choose your modules and set the users, packs or channels for each one. Looking for the five-seat ₹7,000/month Starter bundle?
+            - link "Compare CRM plans" [ref=e484] [cursor=pointer]:
+              - /url: "#plans"
+            - text: .
+          - generic [ref=e485]:
+            - generic [ref=e486]:
+              - generic [ref=e487]: Billing period
+              - combobox "Billing period" [ref=e488] [cursor=pointer]:
+                - option "Monthly — no discount" [selected]
+                - option "Quarterly — 5% off"
+                - option "Half yearly — 10% off"
+                - option "Annual — 15% off"
+            - generic [ref=e489]:
+              - generic [ref=e490]: Estimate currency
+              - combobox "Estimate currency" [ref=e491] [cursor=pointer]:
+                - option "INR (₹)" [selected]
+                - option "USD ($)"
+                - option "AED (د.إ)"
+                - option "GBP (£)"
+                - option "EUR (€)"
+          - generic [ref=e492]: Team presets
+          - generic [ref=e493]:
+            - button "Small sales team" [ref=e494] [cursor=pointer]
+            - button "Call center" [ref=e495] [cursor=pointer]
+            - button "HR & hiring" [ref=e496] [cursor=pointer]
+            - button "Full ecosystem" [ref=e497] [cursor=pointer]
+          - link "View 1 month estimate · ₹6,000 ↓" [ref=e498] [cursor=pointer]:
+            - /url: "#module-summary"
+          - generic [ref=e499]:
+            - generic [ref=e500]: Select modules
+            - button "Select all modules" [ref=e501] [cursor=pointer]
+            - button "Reset modules" [ref=e502] [cursor=pointer]
+          - generic [ref=e503]:
+            - generic [ref=e505] [cursor=pointer]:
+              - checkbox "Hire AI" [ref=e506]
+              - generic [ref=e507]:
+                - text: Hire AI
+                - strong [ref=e508]: ₹600 / user per month
+            - generic [ref=e510] [cursor=pointer]:
+              - checkbox "Avyukta HRIS" [ref=e511]
+              - generic [ref=e512]:
+                - text: Avyukta HRIS
+                - strong [ref=e513]: ₹500 / user per month
+            - generic [ref=e515] [cursor=pointer]:
+              - checkbox "Avyukta LMS" [ref=e516]
+              - generic [ref=e517]:
+                - text: Avyukta LMS
+                - strong [ref=e518]: ₹400 / user per month
+            - generic [ref=e520] [cursor=pointer]:
+              - checkbox "Avyukta Blitz" [ref=e521]
+              - generic [ref=e522]:
+                - text: Avyukta Blitz
+                - strong [ref=e523]: ₹800 / user per month
+            - generic [ref=e525] [cursor=pointer]:
+              - checkbox "AI HRMS (AI Camera)" [ref=e526]
+              - generic [ref=e527]:
+                - text: AI HRMS (AI Camera)
+                - strong [ref=e528]: ₹700 / user per month
+            - generic [ref=e529]:
+              - generic [ref=e530] [cursor=pointer]:
+                - checkbox "Sales CRM" [checked] [ref=e531]
+                - generic [ref=e532]:
+                  - text: Sales CRM
+                  - strong [ref=e533]: ₹1,200 / user per month
+              - generic [ref=e534]:
+                - generic [ref=e535]: Users
+                - generic [ref=e536]:
+                  - button "Decrease Sales CRM quantity" [ref=e537] [cursor=pointer]: −
+                  - spinbutton "Sales CRM quantity" [ref=e538] [cursor=pointer]: "5"
+                  - button "Increase Sales CRM quantity" [ref=e539] [cursor=pointer]: +
+            - generic [ref=e541] [cursor=pointer]:
+              - checkbox "Dialer & Unified IP-PBX" [ref=e542]
+              - generic [ref=e543]:
+                - text: Dialer & Unified IP-PBX
+                - strong [ref=e544]: ₹600 / user per month
+            - generic [ref=e546] [cursor=pointer]:
+              - checkbox "Omni Channels" [ref=e547]
+              - generic [ref=e548]:
+                - text: Omni Channels
+                - strong [ref=e549]: ₹3,000 / pack per month
+            - generic [ref=e551] [cursor=pointer]:
+              - checkbox "Ticketing & Accounts CRM" [ref=e552]
+              - generic [ref=e553]:
+                - text: Ticketing & Accounts CRM
+                - strong [ref=e554]: ₹500 / user per month
+            - generic [ref=e556] [cursor=pointer]:
+              - checkbox "Telco / Trunk Channels" [ref=e557]
+              - generic [ref=e558]:
+                - text: Telco / Trunk Channels
+                - strong [ref=e559]: ₹1,000 / channel per month
+          - generic [ref=e560]:
+            - checkbox "Include estimated 18% GST" [ref=e561]
+            - text: Include estimated 18% GST
+          - generic [ref=e562]: Billing discounts · Quarterly 5% · Half yearly 10% · Annual 15%
+        - generic [ref=e563]:
+          - generic [ref=e564]:
+            - generic [ref=e565]: LIVE PRICE
+            - heading "Estimated monthly price" [level=3] [ref=e567]
+            - generic [ref=e568]: ₹6,000
+            - generic [ref=e569]:
+              - generic [ref=e570]: Sales CRM · 5 user(s)
+              - generic [ref=e571]: ₹6,000/mo
+            - generic [ref=e572]:
+              - generic [ref=e573]: Monthly subtotal
+              - generic [ref=e574]: ₹6,000
+            - generic [ref=e575]:
+              - generic [ref=e576]: Billing period
+              - generic [ref=e577]: 1 month
+            - generic [ref=e578]:
+              - generic [ref=e579]: Period subtotal
+              - generic [ref=e580]: ₹6,000
+            - generic [ref=e581]:
+              - generic [ref=e582]: Period discount
+              - generic [ref=e583]: ₹0
+            - generic [ref=e584]:
+              - generic [ref=e585]: Taxes
+              - generic [ref=e586]: Excluded
+            - generic [ref=e587]:
+              - generic [ref=e588]: Suggested AI tokens per month · 3,000
+              - text: Usage is billed separately. Sales will confirm the minimum billing and final proposal.
+          - group [ref=e589]:
+            - generic "How do tokens and the sandbox work?" [ref=e590] [cursor=pointer]
+          - paragraph [ref=e591]:
+            - text: Compare
+            - button "AV-P-1 purchase terms" [ref=e592] [cursor=pointer]
+            - text: at ₹90,000 one time for 5 seats. The licence price equals about 15 months of this CRM subscription before tax. Hosting, support and usage can change the comparison.
+          - generic [ref=e593]:
+            - generic [ref=e594]:
+              - generic [ref=e595]: Email copy (optional)
+              - textbox "Email copy (optional)" [ref=e596]
+              - generic [ref=e597]:
+                - button "Open email draft" [ref=e598] [cursor=pointer]
+                - button "Download module PDF" [ref=e599] [cursor=pointer]
+            - generic [ref=e600]:
+              - button "Export CSV" [ref=e601] [cursor=pointer]
+              - link "Share on WhatsApp" [ref=e602] [cursor=pointer]:
+                - /url: https://wa.me/919216024667?text=Avyukta%20individual%20module%20estimate%0ASales%20CRM%20%C2%B7%205%20user(s)%20%C2%B7%20%E2%82%B96%2C000%2Fmo%0AMonthly%20subtotal%20%E2%80%94%20%E2%82%B96%2C000%0ABilling%20period%20%E2%80%94%201%20month%0APeriod%20subtotal%20%E2%80%94%20%E2%82%B96%2C000%0APeriod%20discount%20%E2%80%94%20%E2%82%B90%0ATaxes%20%E2%80%94%20Excluded%0APeriod%20total%20(INR)%20%E2%80%94%20%E2%82%B96%2C000%0ASuggested%20AI%20tokens%2Fmonth%3A%203000%20(billed%20separately)
+          - button "Request sandbox or demo" [ref=e603] [cursor=pointer]
+    - generic [ref=e605]:
+      - generic [ref=e606]: SaaS Commercials
+      - heading "Start small. Add anything." [level=2] [ref=e607]
+      - paragraph [ref=e608]: Keep the CRM affordable with a ₹7,000 minimum monthly billing and add communication, AI and telecom components independently. Avyukta also supports subscription, purchase and EMI commercial models for eligible deployments.
+      - generic [ref=e609]:
+        - article [ref=e610]:
+          - generic [ref=e611]: STARTER
+          - heading "CRM Starter" [level=3] [ref=e612]
+          - generic [ref=e613]: ₹7,000 / month
+          - list [ref=e614]:
+            - listitem [ref=e615]: ✓ 5 users
+            - listitem [ref=e616]: ✓ Lead & contact management
+            - listitem [ref=e617]: ✓ Pipeline, stages & follow-ups
+            - listitem [ref=e618]: ✓ Tasks / SOD
+            - listitem [ref=e619]: ✓ Proposals, proforma & invoice
+            - listitem [ref=e620]: ✓ Tickets & dashboards
+          - link "Load Starter estimate" [ref=e621] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e622]:
+          - generic [ref=e623]: MOST POPULAR
+          - heading "CRM Growth" [level=3] [ref=e624]
+          - generic [ref=e625]: ₹12,000 / month
+          - list [ref=e626]:
+            - listitem [ref=e627]: ✓ 10 users
+            - listitem [ref=e628]: ✓ Everything in Starter
+            - listitem [ref=e629]: ✓ Advanced allocation
+            - listitem [ref=e630]: ✓ Email integration
+            - listitem [ref=e631]: ✓ Automation
+            - listitem [ref=e632]: ✓ Omni-channel history
+            - listitem [ref=e633]: ✓ API access
+          - link "Load Growth estimate" [ref=e634] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e635]:
+          - generic [ref=e636]: BUSINESS
+          - heading "CRM Business" [level=3] [ref=e637]
+          - generic [ref=e638]: ₹20,000 / month
+          - list [ref=e639]:
+            - listitem [ref=e640]: ✓ 25 users
+            - listitem [ref=e641]: ✓ Everything in Growth
+            - listitem [ref=e642]: ✓ Advanced analytics
+            - listitem [ref=e643]: ✓ Advanced automation
+            - listitem [ref=e644]: ✓ Advanced dashboards
+            - listitem [ref=e645]: ✓ Priority support
+          - link "Load Business estimate" [ref=e646] [cursor=pointer]:
+            - /url: "#module-estimate"
+        - article [ref=e647]:
+          - generic [ref=e648]: ENTERPRISE
+          - heading "Custom" [level=3] [ref=e649]
+          - generic [ref=e650]: Let's talk
+          - list [ref=e651]:
+            - listitem [ref=e652]: ✓ Custom users
+            - listitem [ref=e653]: ✓ Custom workflows
+            - listitem [ref=e654]: ✓ Advanced integrations
+            - listitem [ref=e655]: ✓ Multi-business support
+            - listitem [ref=e656]: ✓ Dedicated implementation
+            - listitem [ref=e657]: ✓ Enterprise support
+          - button "View Purchase Model Prices" [ref=e658] [cursor=pointer]
+      - generic [ref=e659]:
+        - article [ref=e660]:
+          - generic [ref=e661]: ◉
+          - heading "Avyukta WABA" [level=3] [ref=e662]
+          - paragraph [ref=e663]: Managed WhatsApp Business channel with CRM connectivity.
+          - strong [ref=e664]: ₹3,000 / 2 scans
+        - article [ref=e665]:
+          - generic [ref=e666]: ◎
+          - heading "Avyukta Meta" [level=3] [ref=e667]
+          - paragraph [ref=e668]: Meta / WhatsApp integration, campaigns and automation.
+          - strong [ref=e669]: ₹2,000 / 10 scans
+        - article [ref=e670]:
+          - generic [ref=e671]: ✦
+          - heading "AI Hire" [level=3] [ref=e672]
+          - paragraph [ref=e673]: AI screening, structured interviews, scoring and candidate workflow.
+          - strong [ref=e674]: ₹3,000 / month
+        - article [ref=e675]:
+          - generic [ref=e676]: ∞
+          - heading "AI Tokens" [level=3] [ref=e677]
+          - paragraph [ref=e678]: Usage wallet across supported AI services.
+          - strong [ref=e679]: Actual cost + 10%
+    - generic [ref=e681]:
+      - generic [ref=e682]:
+        - generic [ref=e683]:
+          - generic [ref=e684]: Feature Universe
+          - heading "100+ capabilities. One connected stack." [level=2] [ref=e685]
+          - paragraph [ref=e686]: Explore the feature catalogue across Sales, Task, HRMS, Ticketing, Accounts, Dialer, Omni-channel, AI and integrations.
+        - generic [ref=e687]:
+          - searchbox "Search features" [ref=e688]
+          - 'button "Filter by category: All modules" [ref=e690] [cursor=pointer]':
+            - generic [ref=e691]: All modules
+          - button "Hide cards" [expanded] [ref=e693] [cursor=pointer]
+          - generic [ref=e694]: 126 cards
+      - generic [ref=e695]:
+        - article [ref=e696]:
+          - generic [ref=e697]: Hiring & workforce
+          - heading "Hire AI candidate outreach" [level=3] [ref=e698]
+          - paragraph [ref=e699]: Send WhatsApp interview invitations, reminders and shortlist updates after voice and text screening.
+        - article [ref=e700]:
+          - generic [ref=e701]: Hiring & workforce
+          - heading "Avyukta HRIS onboarding" [level=3] [ref=e702]
+          - paragraph [ref=e703]: Manage employee documents, offer letters and payroll slips.
+        - article [ref=e704]:
+          - generic [ref=e705]: Hiring & workforce
+          - heading "Avyukta LMS training and certification" [level=3] [ref=e706]
+          - paragraph [ref=e707]: Build role-based learning paths, assess skills and issue completion certificates.
+        - article [ref=e708]:
+          - generic [ref=e709]: Hiring & workforce
+          - heading "AI Camera attendance" [level=3] [ref=e710]
+          - paragraph [ref=e711]: Connect CCTV attendance and occupancy to shift logs and payroll.
+        - article [ref=e712]:
+          - generic [ref=e713]: Sales CRM
+          - heading "Avyukta Blitz lead enrichment" [level=3] [ref=e714]
+          - paragraph [ref=e715]: Find and enrich B2B and B2C leads and coordinate voice, WhatsApp, SMS and email outreach.
+        - article [ref=e716]:
+          - generic [ref=e717]: Sales CRM
+          - heading "Automatic follow-up reminders & snooze" [level=3] [ref=e718]
+          - paragraph [ref=e719]: Follow-up automation and controlled next-touch scheduling.
+        - article [ref=e720]:
+          - generic [ref=e721]: Sales CRM
+          - heading "Omni-channel follow-up & marketing" [level=3] [ref=e722]
+          - paragraph [ref=e723]: Coordinate outreach across supported communication channels.
+        - article [ref=e724]:
+          - generic [ref=e725]: Sales CRM
+          - heading "Lead costing & target reports" [level=3] [ref=e726]
+          - paragraph [ref=e727]: Track lead economics and target-wise performance.
+        - article [ref=e728]:
+          - generic [ref=e729]: Sales CRM
+          - heading "Bulk Call / OBD / SMS / WhatsApp" [level=3] [ref=e730]
+          - paragraph [ref=e731]: Run outreach on filtered leads through supported channels.
+        - article [ref=e732]:
+          - generic [ref=e733]: Sales CRM
+          - heading "Progressive & Predictive Dialing" [level=3] [ref=e734]
+          - paragraph [ref=e735]: Use progressive or predictive dialing with sales lead workflows.
+        - article [ref=e736]:
+          - generic [ref=e737]: Sales CRM
+          - heading "Custom fields & data types" [level=3] [ref=e738]
+          - paragraph [ref=e739]: Configure status, disposition and stage-specific fields.
+        - article [ref=e740]:
+          - generic [ref=e741]: Sales CRM
+          - heading "Lead management" [level=3] [ref=e742]
+          - paragraph [ref=e743]: Capture, organize, qualify and manage customer opportunities.
+        - article [ref=e744]:
+          - generic [ref=e745]: Sales CRM
+          - heading "Sales pipeline & stages" [level=3] [ref=e746]
+          - paragraph [ref=e747]: Visualize opportunities through configurable stages.
+        - article [ref=e748]:
+          - generic [ref=e749]: Sales CRM
+          - heading "Lead sourcing" [level=3] [ref=e750]
+          - paragraph [ref=e751]: Maintain source information and lead acquisition context.
+        - article [ref=e752]:
+          - generic [ref=e753]: Sales CRM
+          - heading "Customer history" [level=3] [ref=e754]
+          - paragraph [ref=e755]: Keep communication and activity context with the customer record.
+        - article [ref=e756]:
+          - generic [ref=e757]: Task CRM
+          - heading "Recurring KRA / Tasking" [level=3] [ref=e758]
+          - paragraph [ref=e759]: Create recurring and one-time tasks against KRAs and workflows.
+        - article [ref=e760]:
+          - generic [ref=e761]: Task CRM
+          - heading "Bounce-time triggers" [level=3] [ref=e762]
+          - paragraph [ref=e763]: Trigger actions and reports when task execution exceeds configured timing.
+        - article [ref=e764]:
+          - generic [ref=e765]: Task CRM
+          - heading "Deadline-exceeded triggers" [level=3] [ref=e766]
+          - paragraph [ref=e767]: Generate deadline exception reports and workflows.
+        - article [ref=e768]:
+          - generic [ref=e769]: Task CRM
+          - heading "Dynamic salary & incentive viewer" [level=3] [ref=e770]
+          - paragraph [ref=e771]: View salary/incentive information based on operational activity.
+        - article [ref=e772]:
+          - generic [ref=e773]: Task CRM
+          - heading "WhatsApp / Email / SMS task updates" [level=3] [ref=e774]
+          - paragraph [ref=e775]: Push task-related communication through multiple channels.
+        - article [ref=e776]:
+          - generic [ref=e777]: Task CRM
+          - heading "Happy Code / OTP confirmation" [level=3] [ref=e778]
+          - paragraph [ref=e779]: Confirm leave and task actions through verification.
+        - article [ref=e780]:
+          - generic [ref=e781]: Task CRM
+          - heading "Deadline reminders & snooze" [level=3] [ref=e782]
+          - paragraph [ref=e783]: Manage reminders and deferment controls.
+        - article [ref=e784]:
+          - generic [ref=e785]: Task CRM
+          - heading "Auto user logout" [level=3] [ref=e786]
+          - paragraph [ref=e787]: Automatic logout based on inactivity/no mouse movement or key press.
+        - article [ref=e788]:
+          - generic [ref=e789]: Task CRM
+          - heading "Task assignment & follow-ups" [level=3] [ref=e790]
+          - paragraph [ref=e791]: Assign, update and follow up tasks through the CRM.
+        - article [ref=e792]:
+          - generic [ref=e793]: Task CRM
+          - heading "SOD / priority / reschedule / reassign" [level=3] [ref=e794]
+          - paragraph [ref=e795]: Manage daily work allocation and schedule changes.
+        - article [ref=e796]:
+          - generic [ref=e797]: HRMS CRM
+          - heading "Live task / GPS dashboard" [level=3] [ref=e798]
+          - paragraph [ref=e799]: Monitor operational tasks and location-linked activity.
+        - article [ref=e800]:
+          - generic [ref=e801]: HRMS CRM
+          - heading "Salary & payroll by task / login time" [level=3] [ref=e802]
+          - paragraph [ref=e803]: Connect payroll logic with configured task and login metrics.
+        - article [ref=e804]:
+          - generic [ref=e805]: HRMS CRM
+          - heading "Happy Code leave approval" [level=3] [ref=e806]
+          - paragraph [ref=e807]: Verify leave actions and automate leave marking workflows.
+        - article [ref=e808]:
+          - generic [ref=e809]: HRMS CRM
+          - heading "User screenshots" [level=3] [ref=e810]
+          - paragraph [ref=e811]: Capture screenshots for monitoring and false-tasking checks.
+        - article [ref=e812]:
+          - generic [ref=e813]: HRMS CRM
+          - heading "Appreciation tokens" [level=3] [ref=e814]
+          - paragraph [ref=e815]: Use tokens/cards for appreciation and recognition.
+        - article [ref=e816]:
+          - generic [ref=e817]: HRMS CRM
+          - heading "Penalty cards" [level=3] [ref=e818]
+          - paragraph [ref=e819]: Record configured penalties and workforce controls.
+        - article [ref=e820]:
+          - generic [ref=e821]: HRMS CRM
+          - heading "Deadline / bounce-time cards" [level=3] [ref=e822]
+          - paragraph [ref=e823]: Generate operational cards for exceptions.
+        - article [ref=e824]:
+          - generic [ref=e825]: HRMS CRM
+          - heading "Dialer + omni-channel tasking" [level=3] [ref=e826]
+          - paragraph [ref=e827]: Connect task workflows with DID / PBX and communication channels.
+        - article [ref=e828]:
+          - generic [ref=e829]: HRMS CRM
+          - heading "Attendance & occupancy" [level=3] [ref=e830]
+          - paragraph [ref=e831]: Track attendance and operational occupancy.
+        - article [ref=e832]:
+          - generic [ref=e833]: HRMS CRM
+          - heading "GPS workflows" [level=3] [ref=e834]
+          - paragraph [ref=e835]: Location-aware field operations and follow-up workflows.
+        - article [ref=e836]:
+          - generic [ref=e837]: Ticketing CRM
+          - heading "Centralized ticket management" [level=3] [ref=e838]
+          - paragraph [ref=e839]: Manage support requests in one ticketing layer.
+        - article [ref=e840]:
+          - generic [ref=e841]: Ticketing CRM
+          - heading "Automated ticket routing" [level=3] [ref=e842]
+          - paragraph [ref=e843]: Route tickets for response efficiency.
+        - article [ref=e844]:
+          - generic [ref=e845]: Ticketing CRM
+          - heading "Mandatory timeline updates" [level=3] [ref=e846]
+          - paragraph [ref=e847]: Enforce end-of-day and timeline-defined updates.
+        - article [ref=e848]:
+          - generic [ref=e849]: Ticketing CRM
+          - heading "Multi-channel communication" [level=3] [ref=e850]
+          - paragraph [ref=e851]: Connect supported messaging and communication channels to tickets.
+        - article [ref=e852]:
+          - generic [ref=e853]: Ticketing CRM
+          - heading "Department-wise routing" [level=3] [ref=e854]
+          - paragraph [ref=e855]: Route tickets by department and operational ownership.
+        - article [ref=e856]:
+          - generic [ref=e857]: Ticketing CRM
+          - heading "Happy Code / OTP ticket closure" [level=3] [ref=e858]
+          - paragraph [ref=e859]: Verify customer-dependent ticket closure.
+        - article [ref=e860]:
+          - generic [ref=e861]: Ticketing CRM
+          - heading "Ticket reminders & escalation" [level=3] [ref=e862]
+          - paragraph [ref=e863]: Control pending support actions and escalations.
+        - article [ref=e864]:
+          - generic [ref=e865]: Accounts CRM
+          - heading "Daily accounting summary email" [level=3] [ref=e866]
+          - paragraph [ref=e867]: Send debit, credit and statement-of-account summaries.
+        - article [ref=e868]:
+          - generic [ref=e869]: Accounts CRM
+          - heading "Automated proforma invoicing" [level=3] [ref=e870]
+          - paragraph [ref=e871]: Generate proforma invoices within the accounts workflow.
+        - article [ref=e872]:
+          - generic [ref=e873]: Accounts CRM
+          - heading "Client / vendor / reseller SoA" [level=3] [ref=e874]
+          - paragraph [ref=e875]: Maintain statements of account for key entity types.
+        - article [ref=e876]:
+          - generic [ref=e877]: Accounts CRM
+          - heading "Payment & billing reminders" [level=3] [ref=e878]
+          - paragraph [ref=e879]: Send payment reminders through email / WhatsApp.
+        - article [ref=e880]:
+          - generic [ref=e881]: Accounts CRM
+          - heading "Omni-channel client/vendor/partner communication" [level=3] [ref=e882]
+          - paragraph [ref=e883]: Keep account communication connected to entity records.
+        - article [ref=e884]:
+          - generic [ref=e885]: Accounts CRM
+          - heading "Comprehensive SoA" [level=3] [ref=e886]
+          - paragraph [ref=e887]: Track financial statement history for entities.
+        - article [ref=e888]:
+          - generic [ref=e889]: Accounts CRM
+          - heading "Integrated eKYC & sign-up forms" [level=3] [ref=e890]
+          - paragraph [ref=e891]: Connect verification and signup flows with client websites.
+        - article [ref=e892]:
+          - generic [ref=e893]: Accounts CRM
+          - heading "Invoice & payment tracking" [level=3] [ref=e894]
+          - paragraph [ref=e895]: Track billing, payments and outstanding dues.
+        - article [ref=e896]:
+          - generic [ref=e897]: Dialer
+          - heading "Manual outbound dialer" [level=3] [ref=e898]
+          - paragraph [ref=e899]: Agent-controlled outbound calling.
+        - article [ref=e900]:
+          - generic [ref=e901]: Dialer
+          - heading "Preview outbound dialer" [level=3] [ref=e902]
+          - paragraph [ref=e903]: Preview customer information before dialing.
+        - article [ref=e904]:
+          - generic [ref=e905]: Dialer
+          - heading "Progressive outbound dialer" [level=3] [ref=e906]
+          - paragraph [ref=e907]: Progressively dial leads based on agent availability.
+        - article [ref=e908]:
+          - generic [ref=e909]: Dialer
+          - heading "Predictive outbound dialer" [level=3] [ref=e910]
+          - paragraph [ref=e911]: Predictively dial to improve agent utilization.
+        - article [ref=e912]:
+          - generic [ref=e913]: Dialer
+          - heading "Inbound ACD" [level=3] [ref=e914]
+          - paragraph [ref=e915]: Distribute inbound calls to available agents.
+        - article [ref=e916]:
+          - generic [ref=e917]: Dialer
+          - heading "Single-tree IVRS" [level=3] [ref=e918]
+          - paragraph [ref=e919]: Create single-tree interactive voice response flows.
+        - article [ref=e920]:
+          - generic [ref=e921]: Dialer
+          - heading "Scalability" [level=3] [ref=e922]
+          - paragraph [ref=e923]: Support scaling across single or multiple server capabilities.
+        - article [ref=e924]:
+          - generic [ref=e925]: Dialer
+          - heading "Conference / flashback / transfer / TPV / TPC" [level=3] [ref=e926]
+          - paragraph [ref=e927]: Support advanced call-control workflows.
+        - article [ref=e928]:
+          - generic [ref=e929]: Dialer
+          - heading "Barge / Whisper / Snoop" [level=3] [ref=e930]
+          - paragraph [ref=e931]: Supervisor intervention and coaching controls.
+        - article [ref=e932]:
+          - generic [ref=e933]: Dialer
+          - heading "Custom dispositions" [level=3] [ref=e934]
+          - paragraph [ref=e935]: Cyclic and non-cyclic disposition configurations.
+        - article [ref=e936]:
+          - generic [ref=e937]: Dialer
+          - heading "Agent/Admin CRM/MIS popup" [level=3] [ref=e938]
+          - paragraph [ref=e939]: Provide agent/admin CRM and MIS interaction surfaces.
+        - article [ref=e940]:
+          - generic [ref=e941]: Dialer
+          - heading "Pause codes & custom scripts" [level=3] [ref=e942]
+          - paragraph [ref=e943]: Configure agent pause reasons and scripts.
+        - article [ref=e944]:
+          - generic [ref=e945]: Dialer
+          - heading "DND & URL pass" [level=3] [ref=e946]
+          - paragraph [ref=e947]: Support DND workflows and URL passing.
+        - article [ref=e948]:
+          - generic [ref=e949]: Dialer
+          - heading "Real-time monitoring" [level=3] [ref=e950]
+          - paragraph [ref=e951]: Observe active calling operations in real time.
+        - article [ref=e952]:
+          - generic [ref=e953]: Dialer
+          - heading "Integrated call recording" [level=3] [ref=e954]
+          - paragraph [ref=e955]: Record calls with configured nomenclature.
+        - article [ref=e956]:
+          - generic [ref=e957]: Dialer
+          - heading "Comprehensive reports" [level=3] [ref=e958]
+          - paragraph [ref=e959]: Default reporting plus additional process-specific reports.
+        - article [ref=e960]:
+          - generic [ref=e961]: Dialer
+          - heading "Inbound / outbound / blended" [level=3] [ref=e962]
+          - paragraph [ref=e963]: Support multiple calling directions and blended campaigns.
+        - article [ref=e964]:
+          - generic [ref=e965]: Dialer
+          - heading "Scheduled callbacks" [level=3] [ref=e966]
+          - paragraph [ref=e967]: Schedule callbacks with calendar support.
+        - article [ref=e968]:
+          - generic [ref=e969]: Dialer
+          - heading "Same-agent / anyone / ACD callback" [level=3] [ref=e970]
+          - paragraph [ref=e971]: Control callback ownership and routing.
+        - article [ref=e972]:
+          - generic [ref=e973]: Dialer
+          - heading "Voicemail / VM to email" [level=3] [ref=e974]
+          - paragraph [ref=e975]: Support voicemail workflows and optional email delivery.
+        - article [ref=e976]:
+          - generic [ref=e977]: Dialer
+          - heading "Single / multi campaign" [level=3] [ref=e978]
+          - paragraph [ref=e979]: Manage campaign structures across agents.
+        - article [ref=e980]:
+          - generic [ref=e981]: Dialer
+          - heading "Comprehensive CDRs" [level=3] [ref=e982]
+          - paragraph [ref=e983]: Maintain detailed call records.
+        - article [ref=e984]:
+          - generic [ref=e985]: Dialer
+          - heading "Blended login & CRM popup update" [level=3] [ref=e986]
+          - paragraph [ref=e987]: Connect agent login and CRM activity.
+        - article [ref=e988]:
+          - generic [ref=e989]: Dialer
+          - heading "Number masking" [level=3] [ref=e990]
+          - paragraph [ref=e991]: Protect contact numbers where configured.
+        - article [ref=e992]:
+          - generic [ref=e993]: Dialer
+          - heading "20+ reports & live dashboard" [level=3] [ref=e994]
+          - paragraph [ref=e995]: Monitor campaign, employee and calling performance.
+        - article [ref=e996]:
+          - generic [ref=e997]: Unified IP PBX
+          - heading "Video & Audio Calls" [level=3] [ref=e998]
+          - paragraph [ref=e999]: Internal and external robust calling infrastructure.
+        - article [ref=e1000]:
+          - generic [ref=e1001]: Unified IP PBX
+          - heading "Screen & File Sharing" [level=3] [ref=e1002]
+          - paragraph [ref=e1003]: In-call screen sharing and drag-and-drop file transfers.
+        - article [ref=e1004]:
+          - generic [ref=e1005]: Unified IP PBX
+          - heading "Live Text Chat" [level=3] [ref=e1006]
+          - paragraph [ref=e1007]: Instant messaging capabilities unified within the PBX layer.
+        - article [ref=e1008]:
+          - generic [ref=e1009]: Omni / Integration
+          - heading "Email integration" [level=3] [ref=e1010]
+          - paragraph [ref=e1011]: Connect webmail/email workflows with CRM.
+        - article [ref=e1012]:
+          - generic [ref=e1013]: Omni / Integration
+          - heading "Gmail integration" [level=3] [ref=e1014]
+          - paragraph [ref=e1015]: Connect Gmail workflows through supported integration.
+        - article [ref=e1016]:
+          - generic [ref=e1017]: Omni / Integration
+          - heading "Google Maps integration" [level=3] [ref=e1018]
+          - paragraph [ref=e1019]: Location-aware mapping and field workflows.
+        - article [ref=e1020]:
+          - generic [ref=e1021]: Omni / Integration
+          - heading "WhatsApp integration" [level=3] [ref=e1022]
+          - paragraph [ref=e1023]: Connect WhatsApp communications to CRM workflows.
+        - article [ref=e1024]:
+          - generic [ref=e1025]: Omni / Integration
+          - heading "SMS integration" [level=3] [ref=e1026]
+          - paragraph [ref=e1027]: Connect GSM or SMS gateway workflows.
+        - article [ref=e1028]:
+          - generic [ref=e1029]: Omni / Integration
+          - heading "Google Sheets integration" [level=3] [ref=e1030]
+          - paragraph [ref=e1031]: Push/pull operational data through Google Sheets.
+        - article [ref=e1032]:
+          - generic [ref=e1033]: Omni / Integration
+          - heading "Google Meet integration" [level=3] [ref=e1034]
+          - paragraph [ref=e1035]: Connect meeting workflows where configured.
+        - article [ref=e1036]:
+          - generic [ref=e1037]: Omni / Integration
+          - heading "Google Drive integration" [level=3] [ref=e1038]
+          - paragraph [ref=e1039]: Connect documents and storage workflows.
+        - article [ref=e1040]:
+          - generic [ref=e1041]: Omni / Integration
+          - heading "Google Forms integration" [level=3] [ref=e1042]
+          - paragraph [ref=e1043]: Connect form capture to CRM processes.
+        - article [ref=e1044]:
+          - generic [ref=e1045]: Omni / Integration
+          - heading "Google Calendar integration" [level=3] [ref=e1046]
+          - paragraph [ref=e1047]: Schedule events, reminders and callbacks.
+        - article [ref=e1048]:
+          - generic [ref=e1049]: Omni / Integration
+          - heading "Telephony integration" [level=3] [ref=e1050]
+          - paragraph [ref=e1051]: Connect GSM, SIP, PRI, VoIP and supported trunks.
+        - article [ref=e1052]:
+          - generic [ref=e1053]: Omni / Integration
+          - heading "REST push / pull API" [level=3] [ref=e1054]
+          - paragraph [ref=e1055]: Connect external applications with Avyukta CRM.
+        - article [ref=e1056]:
+          - generic [ref=e1057]: Omni / Integration
+          - heading "Zapier / Make workflows" [level=3] [ref=e1058]
+          - paragraph [ref=e1059]: Connect automation platforms where configured.
+        - article [ref=e1060]:
+          - generic [ref=e1061]: Omni / Integration
+          - heading "CRM partner integrations" [level=3] [ref=e1062]
+          - paragraph [ref=e1063]: Support integrations including Zoho, Bitrix, Asttecs and Espo.
+        - article [ref=e1064]:
+          - generic [ref=e1065]: Omni / Integration
+          - heading "Dialer partner integrations" [level=3] [ref=e1066]
+          - paragraph [ref=e1067]: Support integrations including Genesys, Avaya and Asttecs.
+        - article [ref=e1068]:
+          - generic [ref=e1069]: Omni / Integration
+          - heading "Tally integration" [level=3] [ref=e1070]
+          - paragraph [ref=e1071]: Connect accounting workflows where configured.
+        - article [ref=e1072]:
+          - generic [ref=e1073]: Omni / Integration
+          - heading "Facebook / Twitter integrations" [level=3] [ref=e1074]
+          - paragraph [ref=e1075]: Social channel integration where configured.
+        - article [ref=e1076]:
+          - generic [ref=e1077]: Omni / Integration
+          - heading "Bulk SMS / WhatsApp / voice SMS" [level=3] [ref=e1078]
+          - paragraph [ref=e1079]: Support auditable bulk communication workflows.
+        - article [ref=e1080]:
+          - generic [ref=e1081]: Omni / Integration
+          - heading "Bulk Press-1 campaigns" [level=3] [ref=e1082]
+          - paragraph [ref=e1083]: Support interactive outbound campaign workflows.
+        - article [ref=e1084]:
+          - generic [ref=e1085]: AI / Intelligence
+          - heading "AI Caller" [level=3] [ref=e1086]
+          - paragraph [ref=e1087]: Always-on voice agent for qualification, support, booking and handoff.
+        - article [ref=e1088]:
+          - generic [ref=e1089]: AI / Intelligence
+          - heading "AI Chatbot" [level=3] [ref=e1090]
+          - paragraph [ref=e1091]: Automated messaging conversations and intelligent routing.
+        - article [ref=e1092]:
+          - generic [ref=e1093]: AI / Intelligence
+          - heading "Call transcription & summary" [level=3] [ref=e1094]
+          - paragraph [ref=e1095]: Convert calls into searchable transcripts, summaries and next actions.
+        - article [ref=e1096]:
+          - generic [ref=e1097]: AI / Intelligence
+          - heading "Context-based disposition" [level=3] [ref=e1098]
+          - paragraph [ref=e1099]: Use conversation context to classify outcomes and update stages.
+        - article [ref=e1100]:
+          - generic [ref=e1101]: AI / Intelligence
+          - heading "Automated team lead" [level=3] [ref=e1102]
+          - paragraph [ref=e1103]: AI oversight of hold time, sentiment and talk ratios with escalation.
+        - article [ref=e1104]:
+          - generic [ref=e1105]: AI / Intelligence
+          - heading "Live performance analytics" [level=3] [ref=e1106]
+          - paragraph [ref=e1107]: Slice volume, conversion, productivity and resolution by team/agent/campaign.
+        - article [ref=e1108]:
+          - generic [ref=e1109]: AI / Intelligence
+          - heading "AI Hire" [level=3] [ref=e1110]
+          - paragraph [ref=e1111]: AI screening, structured interviews, scoring and candidate progression.
+        - article [ref=e1112]:
+          - generic [ref=e1113]: AI / Intelligence
+          - heading "AI qualification" [level=3] [ref=e1114]
+          - paragraph [ref=e1115]: Qualify leads instantly using AI workflows.
+        - article [ref=e1116]:
+          - generic [ref=e1117]: AI / Intelligence
+          - heading "Predictive calling intelligence" [level=3] [ref=e1118]
+          - paragraph [ref=e1119]: Use intelligent calling workflows to improve outbound operations.
+        - article [ref=e1120]:
+          - generic [ref=e1121]: AI / Intelligence
+          - heading "Automated QA" [level=3] [ref=e1122]
+          - paragraph [ref=e1123]: Score and review calls using quality automation.
+        - article [ref=e1124]:
+          - generic [ref=e1125]: AI / Intelligence
+          - heading "Human takeover with context" [level=3] [ref=e1126]
+          - paragraph [ref=e1127]: Transfer AI conversations to humans with history, intent and next action.
+        - article [ref=e1128]:
+          - generic [ref=e1129]: AI / Intelligence
+          - heading "Conversation becomes commerce" [level=3] [ref=e1130]
+          - paragraph [ref=e1131]: Connect qualified conversations to product, checkout and payment workflows.
+        - article [ref=e1132]:
+          - generic [ref=e1133]: AI / Intelligence
+          - heading "AI Bill Desk" [level=3] [ref=e1134]
+          - paragraph [ref=e1135]: Intelligent invoice capture, reconciliation and exception workflows.
+        - article [ref=e1136]:
+          - generic [ref=e1137]: AI / Intelligence
+          - heading "GPS detection & reminders" [level=3] [ref=e1138]
+          - paragraph [ref=e1139]: Use field location and outcomes to create follow-up tasks.
+        - article [ref=e1140]:
+          - generic [ref=e1141]: AI / Intelligence
+          - heading "Mobile dialer app" [level=3] [ref=e1142]
+          - paragraph [ref=e1143]: Mobile calling, recording, disposition and CRM sync.
+        - article [ref=e1144]:
+          - generic [ref=e1145]: Security / Platform
+          - heading "Role-based access control" [level=3] [ref=e1146]
+          - paragraph [ref=e1147]: Govern access by role, module, action and field.
+        - article [ref=e1148]:
+          - generic [ref=e1149]: Security / Platform
+          - heading "Field-level permissions" [level=3] [ref=e1150]
+          - paragraph [ref=e1151]: Control sensitive CRM fields with granular policy.
+        - article [ref=e1152]:
+          - generic [ref=e1153]: Security / Platform
+          - heading "Audit trail" [level=3] [ref=e1154]
+          - paragraph [ref=e1155]: Timestamp sensitive actions for traceability.
+        - article [ref=e1156]:
+          - generic [ref=e1157]: Security / Platform
+          - heading "Encryption" [level=3] [ref=e1158]
+          - paragraph [ref=e1159]: Protect communication and data in transit and storage.
+        - article [ref=e1160]:
+          - generic [ref=e1161]: Security / Platform
+          - heading "SSO / identity" [level=3] [ref=e1162]
+          - paragraph [ref=e1163]: Connect identity and verification across touchpoints.
+        - article [ref=e1164]:
+          - generic [ref=e1165]: Security / Platform
+          - heading "Secure recordings" [level=3] [ref=e1166]
+          - paragraph [ref=e1167]: Protect calls, messages and recordings with controlled access.
+        - article [ref=e1168]:
+          - generic [ref=e1169]: Security / Platform
+          - heading "Retention policies" [level=3] [ref=e1170]
+          - paragraph [ref=e1171]: Apply governed retention controls where configured.
+        - article [ref=e1172]:
+          - generic [ref=e1173]: Security / Platform
+          - heading "Executive Command Centre" [level=3] [ref=e1174]
+          - paragraph [ref=e1175]: Monitor human, AI, campaign, voice and queue operations in one view.
+        - article [ref=e1176]:
+          - generic [ref=e1177]: Security / Platform
+          - heading "Live status intelligence" [level=3] [ref=e1178]
+          - paragraph [ref=e1179]: Monitor voice, chat, queue and campaign health in real time.
+        - article [ref=e1180]:
+          - generic [ref=e1181]: Security / Platform
+          - heading "One-click intervention" [level=3] [ref=e1182]
+          - paragraph [ref=e1183]: Listen, coach, transfer, pause or take over from one surface.
+        - article [ref=e1184]:
+          - generic [ref=e1185]: Security / Platform
+          - heading "Executive exception signals" [level=3] [ref=e1186]
+          - paragraph [ref=e1187]: Prioritize operational exceptions instead of dashboard noise.
+        - article [ref=e1188]:
+          - generic [ref=e1189]: Security / Platform
+          - heading "Responsive web platform" [level=3] [ref=e1190]
+          - paragraph [ref=e1191]: Use core workflows across desktop and mobile-sized screens.
+        - article [ref=e1192]:
+          - generic [ref=e1193]: Security / Platform
+          - heading "Mobile field operations" [level=3] [ref=e1194]
+          - paragraph [ref=e1195]: Support distributed teams and field workflows.
+        - article [ref=e1196]:
+          - generic [ref=e1197]: Security / Platform
+          - heading "Inventory & vendor management" [level=3] [ref=e1198]
+          - paragraph [ref=e1199]: Connect stock, procurement, vendor terms and lead times to records.
+    - generic [ref=e1201]:
+      - generic [ref=e1202]: AI Voice Intelligence
+      - heading "Hear Avyukta AI Voice in Action" [level=2] [ref=e1203]
+      - paragraph [ref=e1204]: Listen to English and Hindi / Hinglish demo conversations for Avyukta CRM sales qualification, customer support, and payment reminders.
+      - generic [ref=e1205]:
+        - article [ref=e1206]:
+          - generic [ref=e1207]:
+            - generic [ref=e1208]: READY TO DEMO
+            - generic [ref=e1211]: English demo audio
+          - generic [ref=e1212]:
+            - generic [aria-hidden] [ref=e1213]: ↗
+            - generic [ref=e1214]:
+              - text: OUTBOUND SALES AI
+              - heading "Sales Qualification" [level=3] [ref=e1215]
+          - paragraph [ref=e1216]: Outbound AI caller qualifies a CRM prospect’s team size, manual dialing gap, and schedules a 20-minute CRM demo with WhatsApp invite.
+          - generic [ref=e1217]:
+            - generic [ref=e1218]: Ananya · Avyukta Sales AI
+            - generic [ref=e1219]: AI Agent ↔ Customer
+          - generic [ref=e1220]:
+            - generic [ref=e1221]: Voice language
+            - combobox "Voice language" [ref=e1222] [cursor=pointer]:
+              - option "English (Indian Accent)" [selected]
+              - option "Hindi / Hinglish"
+          - generic "Sales Qualification audio controls" [ref=e1223]:
+            - button "Play Sales Qualification" [ref=e1224] [cursor=pointer]
+            - generic [ref=e1227]:
+              - generic [ref=e1228]:
+                - generic [ref=e1229]: 00:00
+                - generic [ref=e1230]: /
+                - generic [ref=e1231]: 01:36
+              - slider "Seek Sales Qualification audio" [ref=e1232] [cursor=pointer]: "0"
+            - button "Replay Sales Qualification" [ref=e1239] [cursor=pointer]
+        - article [ref=e1242]:
+          - generic [ref=e1243]:
+            - generic [ref=e1244]: READY TO DEMO
+            - generic [ref=e1247]: English demo audio
+          - generic [ref=e1248]:
+            - generic [aria-hidden] [ref=e1249]: ⌖
+            - generic [ref=e1250]:
+              - text: 24×7 INBOUND SUPPORT
+              - heading "Customer Support" [level=3] [ref=e1251]
+          - paragraph [ref=e1252]: Inbound AI support agent verifies an existing CRM account, diagnoses SIP trunk channel status, logs a priority NOC ticket, and warm-transfers.
+          - generic [ref=e1253]:
+            - generic [ref=e1254]: Meera · Avyukta Support AI
+            - generic [ref=e1255]: AI Agent ↔ Customer
+          - generic [ref=e1256]:
+            - generic [ref=e1257]: Voice language
+            - combobox "Voice language" [ref=e1258] [cursor=pointer]:
+              - option "English (Indian Accent)" [selected]
+              - option "Hindi / Hinglish"
+          - generic "Customer Support audio controls" [ref=e1259]:
+            - button "Play Customer Support" [ref=e1260] [cursor=pointer]
+            - generic [ref=e1263]:
+              - generic [ref=e1264]:
+                - generic [ref=e1265]: 00:00
+                - generic [ref=e1266]: /
+                - generic [ref=e1267]: 01:15
+              - slider "Seek Customer Support audio" [ref=e1268] [cursor=pointer]: "0"
+            - button "Replay Customer Support" [ref=e1275] [cursor=pointer]
+        - article [ref=e1278]:
+          - generic [ref=e1279]:
+            - generic [ref=e1280]: READY TO DEMO
+            - generic [ref=e1283]: English demo audio
+          - generic [ref=e1284]:
+            - generic [aria-hidden] [ref=e1285]: ₹
+            - generic [ref=e1286]:
+              - text: COLLECTIONS & BILLING
+              - heading "Payment Reminder" [level=3] [ref=e1287]
+          - paragraph [ref=e1288]: Polite AI billing assistant verifies company domain, shares quarterly CRM + WABA renewal total, logs promise-to-pay, and sends GST PDF + UPI link.
+          - generic [ref=e1289]:
+            - generic [ref=e1290]: Kavya · Avyukta Billing AI
+            - generic [ref=e1291]: AI Agent ↔ Customer
+          - generic [ref=e1292]:
+            - generic [ref=e1293]: Voice language
+            - combobox "Voice language" [ref=e1294] [cursor=pointer]:
+              - option "English (Indian Accent)" [selected]
+              - option "Hindi / Hinglish"
+          - generic "Payment Reminder audio controls" [ref=e1295]:
+            - button "Play Payment Reminder" [ref=e1296] [cursor=pointer]
+            - generic [ref=e1299]:
+              - generic [ref=e1300]:
+                - generic [ref=e1301]: 00:00
+                - generic [ref=e1302]: /
+                - generic [ref=e1303]: 01:32
+              - slider "Seek Payment Reminder audio" [ref=e1304] [cursor=pointer]: "0"
+            - button "Replay Payment Reminder" [ref=e1311] [cursor=pointer]
+    - generic [ref=e1315]:
+      - generic [ref=e1316]: FAQs
+      - heading "Avyukta IntelliCall FAQs" [level=2] [ref=e1317]
+      - paragraph [ref=e1318]: Answers about CRM plans, deployment, calling, campaign rates, digital services and AI voice samples.
+      - generic [ref=e1319]:
+        - group [ref=e1320]:
+          - generic "What is Avyukta IntelliCall CRM? +" [ref=e1321] [cursor=pointer]
+        - group [ref=e1322]:
+          - generic "Which business workflows and modules does the platform cover? +" [ref=e1323] [cursor=pointer]
+        - group [ref=e1324]:
+          - generic "What are the monthly CRM plan prices? +" [ref=e1325] [cursor=pointer]
+        - group [ref=e1326]:
+          - generic "Can Avyukta CRM be hosted on-premise? +" [ref=e1327] [cursor=pointer]
+        - group [ref=e1328]:
+          - generic "Which calling and telephony options are available? +" [ref=e1329] [cursor=pointer]
+        - group [ref=e1330]:
+          - generic "Which omnichannel campaign services are offered? +" [ref=e1331] [cursor=pointer]
+        - group [ref=e1332]:
+          - generic "What are the starting rates for campaign services? +" [ref=e1333] [cursor=pointer]
+        - group [ref=e1334]:
+          - generic "What web, digital marketing and AI services are available? +" [ref=e1335] [cursor=pointer]
+        - group [ref=e1336]:
+          - generic "Can I listen to Avyukta AI voice call samples? +" [ref=e1337] [cursor=pointer]
+        - group [ref=e1338]:
+          - generic "How can I contact Avyukta for pricing or a campaign quote? +" [ref=e1339] [cursor=pointer]
+  - contentinfo "Avyukta Intellicall" [ref=e1340]:
+    - generic [ref=e1341]:
+      - generic [ref=e1342]:
+        - region "Avyukta Intellicall" [ref=e1343]:
+          - heading "Avyukta Intellicall" [level=2] [ref=e1344]
+          - paragraph [ref=e1345]: Avyukta Intellicall has been providing call center technology solutions since 2008, with experience across dialer software, CRM integrations, VoIP, telephony, and communication solutions for BPOs and enterprises.
+        - navigation "Products" [ref=e1346]:
+          - heading "Products" [level=2] [ref=e1347]
+          - list [ref=e1348]:
+            - listitem [ref=e1349]:
+              - link "CRM" [ref=e1350] [cursor=pointer]:
+                - /url: https://www.avyukta.in/crm/
+            - listitem [ref=e1354]:
+              - link "AI" [ref=e1355] [cursor=pointer]:
+                - /url: https://www.avyukta.in/ai/
+            - listitem [ref=e1359]:
+              - link "Omni" [ref=e1360] [cursor=pointer]:
+                - /url: https://www.avyukta.in/omni
+            - listitem [ref=e1364]:
+              - link "A2Z" [ref=e1365] [cursor=pointer]:
+                - /url: https://www.avyukta.in/a2z
+            - listitem [ref=e1369]:
+              - link "Domestic" [ref=e1370] [cursor=pointer]:
+                - /url: https://www.avyukta.in/domestic/
+            - listitem [ref=e1374]:
+              - link "International" [ref=e1375] [cursor=pointer]:
+                - /url: https://www.avyukta.in/international/
+            - listitem [ref=e1379]:
+              - link "Dubai" [ref=e1380] [cursor=pointer]:
+                - /url: https://www.avyukta.in/dubai/
+            - listitem [ref=e1384]:
+              - link "Global" [ref=e1385] [cursor=pointer]:
+                - /url: https://www.avyukta.in/global/
+            - listitem [ref=e1389]:
+              - link "Convo" [ref=e1390] [cursor=pointer]:
+                - /url: https://www.avyukta.in/convo
+            - listitem [ref=e1394]:
+              - link "WABA" [ref=e1395] [cursor=pointer]:
+                - /url: https://www.avyukta.in/waba/
+            - listitem [ref=e1399]:
+              - link "Truecaller" [ref=e1400] [cursor=pointer]:
+                - /url: https://www.avyukta.in/truecaller/
+            - listitem [ref=e1404]:
+              - link "Alliance" [ref=e1405] [cursor=pointer]:
+                - /url: https://www.avyukta.in/alliance/
+            - listitem [ref=e1409]:
+              - link "ITfy" [ref=e1410] [cursor=pointer]:
+                - /url: https://www.avyukta.in/itfy/
+            - listitem [ref=e1414]:
+              - link "Avyukta Promotions" [ref=e1415] [cursor=pointer]:
+                - /url: https://www.avyukta.in/promotions/
+            - listitem [ref=e1419]:
+              - link "Avyukta Brochure" [ref=e1420] [cursor=pointer]:
+                - /url: https://www.avyukta.in/brochure/
+            - listitem [ref=e1424]:
+              - link "Feature List" [ref=e1425] [cursor=pointer]:
+                - /url: https://www.avyukta.in/features
+      - generic [ref=e1429]:
+        - navigation "References" [ref=e1430]:
+          - heading "References" [level=2] [ref=e1431]
+          - list [ref=e1432]:
+            - listitem [ref=e1433]:
+              - link "About Us" [ref=e1434] [cursor=pointer]:
+                - /url: https://www.avyukta.in/about-us.php
+            - listitem [ref=e1438]:
+              - link "Partner" [ref=e1439] [cursor=pointer]:
+                - /url: https://www.avyukta.in/partner/
+            - listitem [ref=e1443]:
+              - link "Architecture" [ref=e1444] [cursor=pointer]:
+                - /url: https://www.avyukta.in/architecture.php
+            - listitem [ref=e1448]:
+              - link "Tutorials" [ref=e1449] [cursor=pointer]:
+                - /url: https://www.avyukta.in/tutorials.php
+            - listitem [ref=e1453]:
+              - link "Case Study" [ref=e1454] [cursor=pointer]:
+                - /url: https://www.avyukta.in/case.php
+            - listitem [ref=e1458]:
+              - link "Request a Feature" [ref=e1459] [cursor=pointer]:
+                - /url: https://www.avyukta.in/requestafeature/
+            - listitem [ref=e1463]:
+              - link "CRM Pricing" [ref=e1464] [cursor=pointer]:
+                - /url: https://www.avyukta.in/crmpricing/
+            - listitem [ref=e1468]:
+              - link "AI Pricing" [ref=e1469] [cursor=pointer]:
+                - /url: https://www.avyukta.in/aipricing/
+            - listitem [ref=e1473]:
+              - link "Avyukta Price Portal" [ref=e1474] [cursor=pointer]:
+                - /url: https://www.avyukta.in/portal
+            - listitem [ref=e1478]:
+              - link "Mobile App" [ref=e1479] [cursor=pointer]:
+                - /url: https://www.avyukta.in/mobileapp/
+        - region "Contact Us" [ref=e1483]:
+          - heading "Contact Us" [level=2] [ref=e1484]
+          - list [ref=e1485]:
+            - listitem [ref=e1486]:
+              - generic [ref=e1487]: Email Us
+              - link "sales@avyukta.in" [ref=e1488] [cursor=pointer]:
+                - /url: mailto:sales@avyukta.in
+            - listitem [ref=e1492]:
+              - generic [ref=e1493]: Phone
+              - link "+91-8560-000-600" [ref=e1494] [cursor=pointer]:
+                - /url: tel:+918560000600
+            - listitem [ref=e1498]:
+              - generic [ref=e1499]: Location
+              - link "A-26, Laxminarayan Vihar, Between Mahadev Mandir and Kirana, Near Kotecha Building, Vande Mataram Road, Bharat Mata Circle, Jaipur, 302020" [ref=e1500] [cursor=pointer]:
+                - /url: https://g.page/avyukta-intellicall?share
+          - list "Social media" [ref=e1504]:
+            - listitem [ref=e1505]:
+              - link "Facebook" [ref=e1506] [cursor=pointer]:
+                - /url: https://www.facebook.com/dialerindia
+            - listitem [ref=e1510]:
+              - link "Twitter" [ref=e1511] [cursor=pointer]:
+                - /url: https://twitter.com/avyukta_ecall
+            - listitem [ref=e1515]:
+              - link "LinkedIn" [ref=e1516] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/avyukta-intellicall1/
+            - listitem [ref=e1520]:
+              - link "YouTube" [ref=e1521] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCAsFNU9xLxzQYixHDnronAw/videos
+    - paragraph [ref=e1525]: © Copyright 2026 by Avyukta Intellicall, All Rights Reserved
+  - dialog "Request a sandbox or demo" [ref=e1526]:
+    - generic [ref=e1527]:
+      - generic [ref=e1528]:
+        - heading "Request a sandbox or demo" [level=2] [ref=e1529]
+        - button "Close dialog" [ref=e1530] [cursor=pointer]: ×
+      - generic [ref=e1531]:
+        - paragraph [ref=e1532]: AI Voice & Chat Agents Live Demo
+        - generic [ref=e1533]:
+          - text: Choose an option
+          - combobox "Choose an option" [ref=e1534] [cursor=pointer]:
+            - option "₹500 seven-day sandbox"
+            - option "Free 15-minute live demo" [selected]
+        - generic [ref=e1535]:
+          - text: Your name
+          - textbox "Your name" [ref=e1536] [cursor=pointer]: Demo User
+        - generic [ref=e1537]:
+          - text: Callback number
+          - textbox "Callback number" [active] [ref=e1538] [cursor=pointer]: 12+34+5678
+        - button "Continue on WhatsApp" [ref=e1539] [cursor=pointer]
+  - button "Scroll back to top" [ref=e1540] [cursor=pointer]: ↑
+  - complementary "Global Quick Contact Actions":
+    - generic [ref=e1542]:
+      - button "Connect" [ref=e1543] [cursor=pointer]
+      - button "Hide quick contact buttons" [expanded] [ref=e1547] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  27  |   await page.getByRole('button', { name: 'Download module PDF' }).click();
+  28  |   const pdf = await readFile(await (await pdfReady).path());
+  29  |   expect(pdf.subarray(0, 5).toString()).toBe('%PDF-');
+  30  |   await page.getByRole('button', { name: 'Request sandbox or demo' }).click();
+  31  |   await expect(page.getByRole('dialog')).toContainText('₹36,993');
+  32  |   await page.getByLabel('Your name').fill('Demo User');
+  33  |   await page.getByLabel('Callback number').fill('1234567890');
+  34  |   await page.evaluate(() => { window.open = url => { window.enquiryUrl = url; }; });
+  35  |   await page.getByRole('button', { name: 'Continue on WhatsApp' }).click();
+  36  |   expect(decodeURIComponent(await page.evaluate(() => window.enquiryUrl))).toContain('Demo User');
+  37  |   await page.keyboard.press('Escape');
+  38  |   await expect(page.getByRole('dialog')).toHaveCount(0);
+  39  | });
+  40  | 
+  41  | test('legacy stack calculator is hidden and bundle handoff updates module calculator and purchase models', async ({ page }) => {
+  42  |   await expect(page.locator('#pdf-zone')).toHaveCount(0);
+  43  |   for (const [plan, amount] of [['Starter', '₹7,000'], ['Growth', '₹12,000'], ['Business', '₹20,000']]) {
+  44  |     await page.getByRole('link', { name: 'Load ' + plan + ' estimate' }).click();
+  45  |     await expect(page.locator('.module-print .totalprice')).toHaveText(amount);
+  46  |     await expect(page.locator('.module-print')).toContainText('CRM ' + plan + ' bundle');
+  47  |   }
+  48  |   await expect(page.getByRole('spinbutton', { name: 'Sales CRM quantity' })).toHaveValue('25');
+  49  |   await expect(page.getByRole('link', { name: 'Share on WhatsApp' })).toHaveAttribute('href', /CRM%20Business%20bundle/);
+  50  |   await page.getByLabel('Estimate currency', { exact: true }).selectOption('USD');
+  51  |   await expect(page.locator('.module-print .totalprice')).toHaveText('$240');
+  52  |   await page.getByRole('button', { name: 'View Purchase Model Prices' }).click();
+  53  |   await expect(page.getByRole('dialog')).toContainText('$1,080');
+  54  |   await page.getByRole('button', { name: 'Request AV-P-1', exact: true }).click();
+  55  |   await expect(page.getByRole('dialog')).toContainText('AV-P-1 · one-time purchase $1,080');
+  56  | });
+  57  | 
+  58  | test('mobile menu, theme, video and feature search', async ({ page }) => {
+  59  |   await page.setViewportSize({ width: 390, height: 844 });
+  60  |   await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+  61  |   await page.getByRole('button', { name: 'Open section menu' }).click();
+  62  |   await page.getByRole('navigation', { name: 'Mobile Sections Navigation' }).getByRole('link', { name: 'Platforms' }).click();
+  63  |   await page.route('https://drive.google.com/**', route => route.fulfill({ body: '', contentType: 'text/html' }));
+  64  |   await page.getByRole('button', { name: '▶ Complete Avyukta ecosystem' }).click();
+  65  |   const videoDialog = page.getByRole('dialog');
+  66  |   await expect(videoDialog.locator('iframe')).toHaveAttribute('src', /drive.google.com.*preview$/);
+  67  |   const dialogBox = await videoDialog.boundingBox();
+  68  |   expect(dialogBox.x).toBeGreaterThanOrEqual(0);
+  69  |   expect(dialogBox.x + dialogBox.width).toBeLessThanOrEqual(391);
+  70  |   expect(dialogBox.height).toBeGreaterThanOrEqual(800);
+  71  |   await page.getByRole('button', { name: 'Close dialog' }).click();
+  72  |   await expect(page.locator('.ecosystem-dialog iframe')).toHaveCount(0);
+  73  |   await page.getByRole('button', { name: '▶ Dialer, CRM and task management' }).click();
+  74  |   await expect(page.getByRole('dialog').locator('iframe')).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/tK4f87RQKQg\?playsinline=1/);
+  75  |   await page.getByRole('button', { name: 'Close player' }).click();
+  76  |   await expect(page.locator('.ecosystem-dialog iframe')).toHaveCount(0);
+  77  |   await page.getByRole('searchbox', { name: 'Search features' }).fill('blitz');
+  78  |   await expect(page.locator('#features')).toContainText('Avyukta Blitz lead enrichment');
+  79  |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  80  | });
+  81  | 
+  82  | test('hero promotion slider switches slides cleanly in light, dark and mobile views', async ({ page }) => {
+  83  |   await expect(page.locator('#hero')).toContainText('Voice & Chat Agents');
+  84  |   await expect(page.locator('.voice-art-img')).toBeVisible();
+  85  |   await expect.poll(() => page.locator('.voice-art-img').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+  86  | 
+  87  |   await page.getByRole('button', { name: 'Next promotion' }).click();
+  88  |   await expect(page.locator('#hero')).toContainText('Why Avyukta CRM?');
+  89  |   await expect(page.locator('.hero-single-img')).toBeVisible();
+  90  | 
+  91  |   await page.getByRole('button', { name: 'Inspect hero image', exact: true }).click();
+  92  |   await page.keyboard.press('ArrowLeft');
+  93  |   await page.keyboard.press('Escape');
+  94  |   await expect(page.getByRole('button', { name: 'Inspect hero image', exact: true })).toBeVisible();
+  95  | 
+  96  |   await page.getByRole('button', { name: 'Show promotion 1, AI Voice & Chat Agents' }).click();
+  97  |   await expect(page.locator('#hero')).toContainText('₹5,000');
+  98  | 
+  99  |   await page.getByRole('button', { name: /FREE.*Live Demo/ }).click();
+  100 |   await expect(page.getByLabel('Choose an option')).toHaveValue('Free 15-minute live demo');
+  101 |   await expect(page.getByRole('dialog')).toContainText('AI Voice & Chat Agents Live Demo');
+  102 |   await page.getByRole('button', { name: 'Close dialog' }).click();
+  103 | 
+  104 |   await page.setViewportSize({ width: 390, height: 844 });
+  105 |   await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+  106 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  107 | });
+  108 | 
+  109 | test('mobile demo form blocks invalid entries and accepts a corrected callback', async ({ page }) => {
+  110 |   await page.setViewportSize({ width: 360, height: 800 });
+  111 |   await page.evaluate(() => { window.open = url => { window.enquiryUrl = url; }; });
+  112 |   await page.getByRole('button', { name: /FREE.*Live Demo/ }).click();
+  113 |   const form = page.getByRole('dialog');
+  114 |   const submit = form.getByRole('button', { name: 'Continue on WhatsApp' });
+  115 |   const name = form.getByLabel('Your name');
+  116 |   const phone = form.getByLabel('Callback number');
+  117 |   await submit.click();
+  118 |   await expect(name).toBeFocused();
+  119 |   await name.fill('  ');
+  120 |   await phone.fill('9876543210');
+  121 |   await submit.click();
+  122 |   expect(await name.evaluate(field => field.validity.customError)).toBe(true);
+  123 |   await name.fill('Demo User');
+  124 |   for (const invalid of ['abc1234', '123456', '12+34+5678', '1234567890123456']) {
+  125 |     await phone.fill(invalid);
+  126 |     await submit.click();
+> 127 |     expect(await phone.evaluate(field => field.validity.customError)).toBe(true);
+      |                                                                       ^ Error: expect(received).toBe(expected) // Object.is equality
+  128 |     expect(await page.evaluate(() => window.enquiryUrl)).toBeUndefined();
+  129 |   }
+  130 |   await phone.fill('+91 (98765) 43210');
+  131 |   await submit.click();
+  132 |   expect(decodeURIComponent(await page.evaluate(() => window.enquiryUrl))).toContain('+91 (98765) 43210');
+  133 | });
+  134 | 
+```

@@ -253,7 +253,7 @@ button.eco-link { background: none; border: 0; cursor: pointer; padding: 0; }
 .module-export .btn-group,
 .module-export .eco-actions {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
   gap: 8px;
   width: 100%;
 }
@@ -2820,7 +2820,7 @@ audio::-webkit-media-controls-panel {
   text-align: left;
 }
 
-.site-footer[data-theme='dark'] {
+[data-theme='dark'] .site-footer {
   --footer-background: var(--bg);
   --footer-text: var(--text);
   --footer-muted: var(--muted);
@@ -4725,7 +4725,21 @@ footer {
     max-width: 100px;
   }
 
-  .navright a.navbtn {
+  .navright a.navbtn:not(.cart-link) {
+    display: none;
+  }
+}
+
+.navright a.cart-link {
+  display: inline-flex;
+  width: auto;
+  gap: 4px;
+  padding-inline: 8px;
+}
+
+@media (max-width: 1366px), (max-height: 500px) {
+  .calculator-visible .fcw-mobile-wrap,
+  .calculator-visible #topBtn {
     display: none;
   }
 }
@@ -7380,4 +7394,20 @@ footer {
   .voice-trust-strip {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+@media (max-width: 740px) {
+  .voice-demo-label small, .voice-trust-item span, .promo-eyebrow,
+  .promo-benefit strong, .dynamic-sidebar-header span, .cat-tab-count,
+  .cat-tab-sub, .dynamic-sidebar-more-label, .workspace-feature-pill,
+  .caption-tag, .price .tag, .fcat, .status-txt, .voice-tier-tag,
+  .voice-demo-meta, .voice-lang-control label, .voice-time-row {
+    font-size: 12px;
+  }
+  .promo-industry span, .module-print .taxnote, .fcard p,
+  .price li, .addon p, .voice-feature-text strong {
+    font-size: 14px;
+  }
+  .voice-demo-top, .voice-demo-meta { flex-wrap: wrap; }
+  .module-quantity .seatrow input, .voice-lang-control select { font-size: 16px; }
 }

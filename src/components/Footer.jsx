@@ -2,13 +2,13 @@ import React from 'react';
 
 const FOOTER_CSS = `
 .site-footer {
-  color-scheme: dark;
+  color-scheme: inherit;
   --ft-bg-0: var(--bg);
   --ft-bg-1: var(--card2);
   --ft-brand: var(--gold);
   --ft-on-brand: var(--bg);
   --ft-text: var(--text);
-  --ft-text-dim: #c6c0b6;
+  --ft-text-dim: var(--muted);
   --ft-surface: transparent;
   --ft-surface-hi: rgb(233 204 147 / .035);
   --ft-stroke: var(--line);
@@ -143,7 +143,7 @@ const FOOTER_CSS = `
 .site-footer .ft-label {
   display: block;
   margin-bottom: 6px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -269,7 +269,7 @@ function LinkList({ items }) {
 
 export default function Footer() {
   return (
-    <footer className="site-footer" data-theme="dark" role="contentinfo" aria-label="Avyukta Intellicall" data-html2canvas-ignore>
+    <footer className="site-footer" role="contentinfo" aria-label="Avyukta Intellicall" data-html2canvas-ignore>
       <style>{FOOTER_CSS}</style>
 
       <div className="ft-directory" id="site-directory">
